@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { Trophy, Code } from "lucide-react"
 
 const CodingCompetitions = () => {
@@ -11,6 +12,7 @@ const CodingCompetitions = () => {
       description: "Team Lead - Won 1st place in Harvard's annual puzzle competition solving 9/9 puzzles",
       badge: "1st Place",
       badgeColor: "bg-amber-500/20 text-amber-400 border-amber-500/20",
+      image: "https://media.licdn.com/dms/image/v2/D4E2DAQHeoAt9a52O_A/profile-treasury-image-shrink_800_800/B4EZgNN2iaHIAY-/0/1752568393582?e=1774263600&v=beta&t=r2JIJWEtwoD9yO8e_f-2QxzWLSj9ZFPQMo8knl07KKU",
     },
     {
       name: "CALICO Coding Competition",
@@ -19,6 +21,7 @@ const CodingCompetitions = () => {
       description: "Competed in UC Berkeley's prestigious coding competition, ranked 133rd globally",
       badge: "Bronze Medal",
       badgeColor: "bg-amber-600/20 text-amber-500 border-amber-600/20",
+      image: "https://media.licdn.com/dms/image/v2/D4E22AQGfprJcgJ538g/feedshare-shrink_800/feedshare-shrink_800/0/1733075642327?e=1775088000&v=beta&t=L9ZqWkjurUrfTAkHmoik-mfmYovkMI18wbbpN2JQ8IQ",
     },
     {
       name: "MIT Coding Contest 2025",
@@ -27,6 +30,7 @@ const CodingCompetitions = () => {
       description: "Placed 66th worldwide among 500+ elite global teams, top 1%",
       badge: "Top 1%",
       badgeColor: "bg-cyan-500/20 text-cyan-400 border-cyan-500/20",
+      image: "https://media.licdn.com/dms/image/v2/D4E22AQEBDOGfAyrrEw/feedshare-shrink_800/B4EZSFgpnXGgAg-/0/1737406732389?e=1775088000&v=beta&t=mkUbsZpBst1CRr4JO-EJcDo3j6tdSvcTLT0Kscu6U30",
     },
     {
       name: "Advent of Code 2024",
@@ -35,6 +39,7 @@ const CodingCompetitions = () => {
       description: "Completed daily programming puzzles throughout December, all 50 stars earned",
       badge: "Rank #36",
       badgeColor: "bg-emerald-500/20 text-emerald-400 border-emerald-500/20",
+      image: "https://media.licdn.com/dms/image/v2/D4E22AQHH5xlxaLZvZw/feedshare-shrink_800/B4EZP8jzQRHkAg-/0/1735109091926?e=1775088000&v=beta&t=7qfQ61BRD7JmNL5NZeuyUQb6OpIxTDae-xrsO_8egKE",
     },
   ]
 
@@ -57,24 +62,39 @@ const CodingCompetitions = () => {
           {competitions.map((comp, index) => (
             <div
               key={index}
-              className="bg-[#111111] rounded-2xl p-6 border border-gray-800/60 hover:border-gray-700 transition-all duration-300"
+              className="group bg-[#111111] rounded-2xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300"
             >
-              <div className="flex items-start justify-between mb-3">
-                <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-lg bg-[#1a1a1a] border border-gray-800/60 flex items-center justify-center">
+              {/* Image */}
+              <div className="relative h-44 overflow-hidden">
+                <Image
+                  src={comp.image}
+                  alt={comp.name}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#111111] via-transparent to-transparent" />
+
+                {/* Badge */}
+                <div className="absolute top-3 right-3">
+                  <span className={`px-2.5 py-1 text-xs font-medium rounded-md border backdrop-blur-sm ${comp.badgeColor}`}>
+                    {comp.badge}
+                  </span>
+                </div>
+              </div>
+
+              {/* Content */}
+              <div className="p-5">
+                <div className="flex items-center gap-3 mb-2">
+                  <div className="w-8 h-8 rounded-lg bg-[#1a1a1a] border border-gray-800/60 flex items-center justify-center">
                     <Code className="w-4 h-4 text-cyan-400" />
                   </div>
                   <div>
                     <h3 className="font-bold text-white">{comp.name}</h3>
-                    <p className="text-cyan-400 text-sm">{comp.org}</p>
+                    <p className="text-cyan-400 text-xs">{comp.org} &bull; {comp.year}</p>
                   </div>
                 </div>
-                <span className={`px-2.5 py-1 text-xs font-medium rounded border ${comp.badgeColor}`}>
-                  {comp.badge}
-                </span>
+                <p className="text-gray-400 text-sm leading-relaxed mt-2">{comp.description}</p>
               </div>
-              <p className="text-xs text-gray-600 mb-2">{comp.year}</p>
-              <p className="text-gray-400 text-sm leading-relaxed">{comp.description}</p>
             </div>
           ))}
         </div>

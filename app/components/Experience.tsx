@@ -205,36 +205,35 @@ const Experience = () => {
 
           {/* Education Section */}
           <div className="mt-16">
-            <h3 className="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent mb-8 ml-14">
+            <h3 className="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent mb-8 text-center">
               Education
             </h3>
 
-            <div className="relative pl-14">
-              {/* Timeline dot */}
-              <div className="absolute left-[14px] top-8 w-3 h-3 rounded-full bg-[#0a0a0a] border-2 border-cyan-500 z-10" />
-
+            <div className="max-w-3xl mx-auto">
               <div className="bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
                 <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
-                  <div className="flex items-start gap-3">
-                    <div className="w-10 h-10 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center flex-shrink-0">
-                      <GraduationCap className="w-5 h-5 text-cyan-400" />
+                  <div>
+                    <h4 className="font-bold text-white text-lg">Bachelor of Science in Computer Science</h4>
+                    <div className="flex items-center gap-1.5 mt-1.5 text-sm text-gray-500">
+                      <GraduationCap className="w-3.5 h-3.5 text-emerald-400" />
+                      <span>University of Agriculture Faisalabad (UAF)</span>
                     </div>
-                    <div>
-                      <h4 className="font-bold text-white text-lg">Bachelor of Science in Information Technology</h4>
-                      <div className="flex items-center gap-1.5 mt-1 text-sm text-gray-500">
-                        <MapPin className="w-3.5 h-3.5" />
-                        <span>University of Agriculture, Faisalabad (UAF)</span>
-                      </div>
-                      <p className="text-gray-400 text-sm mt-3">
-                        Focused on software engineering, algorithms, and artificial intelligence.
-                      </p>
-                      <p className="text-white font-medium text-sm mt-2">CGPA: 3.22 / 4.00</p>
+                    <p className="text-gray-400 text-sm mt-4">
+                      Focused on software engineering, algorithms, and artificial intelligence.
+                    </p>
+                    <div className="flex flex-wrap gap-2 mt-4">
+                      <span className="px-3 py-1 text-xs font-medium text-cyan-400 border border-cyan-500/30 rounded-md">
+                        Find My Purpose
+                      </span>
+                      <span className="px-3 py-1 text-xs font-medium text-cyan-400 border border-cyan-500/30 rounded-md">
+                        Learn What I Love
+                      </span>
                     </div>
                   </div>
 
                   <span className="flex items-center gap-1.5 px-3 py-1.5 bg-cyan-500/10 border border-cyan-500/20 rounded-full text-cyan-400 text-sm font-medium flex-shrink-0 self-start">
                     <Calendar className="w-3.5 h-3.5" />
-                    Sep 2020 – Nov 2024
+                    2020 - 2024
                   </span>
                 </div>
               </div>
