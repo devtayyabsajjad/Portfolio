@@ -120,7 +120,7 @@ const Hero = () => {
 
               {/* Badge overlapping bottom of image */}
               <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 z-10 bg-[#181818]/90 backdrop-blur-sm text-white px-5 py-2.5 rounded-xl text-sm font-medium border border-cyan-500/20 whitespace-nowrap shadow-xl shadow-black/30">
-                4x Hackathon <span className="text-cyan-400 font-semibold">Winner</span>
+                Software <span className="text-cyan-400 font-semibold">Engineer</span>
               </div>
             </div>
           </div>
