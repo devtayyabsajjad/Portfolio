@@ -35,7 +35,7 @@ const Hero = () => {
             {/* Name */}
             <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-[8rem] xl:text-[9rem] font-bold leading-[1.1] mb-8 tracking-tight">
               <span className="text-white block">Tayyab</span>
-              <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent block pb-4">
+              <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent block pb-6">
                 Sajjad
               </span>
             </h1>
