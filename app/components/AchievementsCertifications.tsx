@@ -8,7 +8,7 @@ const AchievementsCertifications = () => {
     {
       name: "Google Code Jam 2023",
       org: "Google",
-      image: "https://drive.google.com/uc?export=view&id=1FJRqELpn9Ts2X-UFkggMOtuSeuxBQWuA",
+      image: "https://drive.google.com/thumbnail?id=1FJRqELpn9Ts2X-UFkggMOtuSeuxBQWuA&sz=w800",
     },
     {
       name: "Wordsprint Hackathon 5.0",
@@ -32,7 +32,7 @@ const AchievementsCertifications = () => {
       name: "Lablab.ai",
       subtitle: "Hackathons",
       count: "5+",
-      image: "https://lablab.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flablab-logo.0e55f70d.png&w=96&q=75",
+      image: "https://media.licdn.com/dms/image/v2/D4D0BAQFADxlWWIYQkA/company-logo_200_200/B4DZq19tCZJMAM-/0/1763989443119/lablab_ai_logo?e=2147483647&v=beta&t=EyyFxYf2vikvTXOqLGp7ZBGD0mF6aNavUDTRusRL9eQ",
     },
     {
       name: "Devpost",
