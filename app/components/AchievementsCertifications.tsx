@@ -64,7 +64,7 @@ const AchievementsCertifications = () => {
     <section id="achievements" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
       <div className="container mx-auto px-6">
         {/* Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-16 scroll-fade-up">
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
             Achievements & Certifications
           </h2>
@@ -81,7 +81,7 @@ const AchievementsCertifications = () => {
               <h3 className="text-lg font-bold text-cyan-400">Certificates & Recognitions</h3>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 scroll-stagger">
               {certifications.map((cert, index) => (
                 <div
                   key={index}
@@ -129,7 +129,7 @@ const AchievementsCertifications = () => {
               <h3 className="text-lg font-bold text-cyan-400">Hackathons & Tech Events</h3>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-6">
+            <div className="grid md:grid-cols-2 gap-6 scroll-fade-up">
               {/* FAST Daira */}
               <div className="bg-[#111111] rounded-2xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
                 <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5 p-3">
@@ -256,7 +256,7 @@ const AchievementsCertifications = () => {
               <h3 className="text-lg font-bold text-cyan-400">Hackathon Platforms</h3>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 scroll-stagger">
               {hackathonPlatforms.map((platform, index) => (
                 <div
                   key={index}

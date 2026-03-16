@@ -13,10 +13,12 @@ import MentorshipSection from "./components/MentorshipSection"
 import Testimonials from "./components/Testimonials"
 import Contact from "./components/Contact"
 import Footer from "./components/Footer"
+import ScrollAnimations from "./components/ScrollAnimations"
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#0a0a0a] text-white">
+      <ScrollAnimations />
       <Header />
       <Hero />
       <TimesSquareFeature />

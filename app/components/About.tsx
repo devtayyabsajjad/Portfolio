@@ -7,7 +7,7 @@ const About = () => {
     <section id="about" className="py-24 bg-[#0a0a0a] relative">
       <div className="container mx-auto px-6">
         {/* Section Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-16 scroll-fade-up">
           <span className="inline-block px-4 py-1.5 border border-cyan-500/30 text-cyan-400 rounded-full text-sm font-medium mb-6">
             About Me
           </span>
@@ -23,7 +23,7 @@ const About = () => {
         </div>
 
         {/* Background Card */}
-        <div className="max-w-3xl mx-auto">
+        <div className="max-w-3xl mx-auto scroll-fade-up">
           <div className="bg-[#111111] rounded-2xl p-8 md:p-10 border border-gray-800/60">
             <h3 className="text-xl font-bold text-white mb-6">Background</h3>
 

@@ -50,7 +50,7 @@ const HackathonWinners = () => {
     <section id="hackathons" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
       <div className="container mx-auto px-6">
         {/* Header */}
-        <div className="text-center mb-12">
+        <div className="text-center mb-12 scroll-fade-up">
           <div className="flex items-center justify-center gap-3 mb-2">
             <Trophy className="w-8 h-8 text-amber-400" />
             <h2 className="text-4xl sm:text-5xl font-bold text-white">Hackathon Winners</h2>
@@ -59,7 +59,7 @@ const HackathonWinners = () => {
         </div>
 
         {/* Hackathon Cards */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto mb-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto mb-16 scroll-fade-up scroll-stagger">
           {hackathons.map((hack, index) => (
             <div
               key={index}
@@ -114,7 +114,7 @@ const HackathonWinners = () => {
           {stats.map((stat, index) => (
             <div
               key={index}
-              className="text-center p-6 bg-[#111111] rounded-xl border border-gray-800/60"
+              className="text-center p-6 bg-[#111111] rounded-xl border border-gray-800/60 scroll-scale"
             >
               <p className="text-2xl md:text-3xl font-bold text-white mb-1">{stat.value}</p>
               <p className="text-sm text-gray-500">{stat.label}</p>

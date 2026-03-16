@@ -75,7 +75,7 @@ const Testimonials = () => {
 
       <div className="container mx-auto px-6 relative z-10">
         {/* Section Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-16 scroll-fade-up">
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
             Testimonials
           </h2>
@@ -91,7 +91,7 @@ const Testimonials = () => {
             <h3 className="text-lg font-bold text-white">LinkedIn Recommendations</h3>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-4">
+          <div className="grid md:grid-cols-2 gap-4 scroll-stagger">
             {linkedinRecommendations.map((rec, index) => (
               <div
                 key={index}
@@ -139,7 +139,7 @@ const Testimonials = () => {
             </a>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-4">
+          <div className="grid md:grid-cols-3 gap-4 scroll-stagger">
             {topmateReviews.map((review, index) => (
               <div
                 key={index}

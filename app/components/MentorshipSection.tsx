@@ -51,7 +51,7 @@ const MentorshipSection = () => {
     <section id="mentorship" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
       <div className="container mx-auto px-6">
         {/* Header */}
-        <div className="text-center mb-12">
+        <div className="text-center mb-12 scroll-fade-up">
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
             Mentorship
           </h2>
@@ -65,7 +65,7 @@ const MentorshipSection = () => {
           <div className="bg-[#111111] rounded-2xl border border-gray-800/60 overflow-hidden">
             <div className="grid md:grid-cols-2 gap-0">
               {/* Left - Badge Cards Visual */}
-              <div className="bg-[#0d0d0d] p-8 flex flex-col items-center justify-center">
+              <div className="bg-[#0d0d0d] p-8 flex flex-col items-center justify-center scroll-fade-left">
                 <div className="grid grid-cols-2 gap-3 mb-6 w-full max-w-[280px]">
                   {badgeCards.map((badge, index) => (
                     <div
@@ -93,7 +93,7 @@ const MentorshipSection = () => {
               </div>
 
               {/* Right - Content */}
-              <div className="p-8">
+              <div className="p-8 scroll-fade-right">
                 <h3 className="text-xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent mb-2">
                   Topmate Mentorship
                 </h3>

@@ -47,7 +47,7 @@ const CodingCompetitions = () => {
     <section id="competitions" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
       <div className="container mx-auto px-6">
         {/* Header */}
-        <div className="text-center mb-12">
+        <div className="text-center mb-12 scroll-fade-up">
           <div className="flex items-center justify-center gap-3 mb-4">
             <Trophy className="w-7 h-7 text-amber-400" />
             <h2 className="text-4xl sm:text-5xl font-bold text-white">International Coding Competitions</h2>
@@ -58,7 +58,7 @@ const CodingCompetitions = () => {
         </div>
 
         {/* Competition Cards */}
-        <div className="grid md:grid-cols-2 gap-4 max-w-5xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-4 max-w-5xl mx-auto scroll-fade-up scroll-stagger">
           {competitions.map((comp, index) => (
             <div
               key={index}

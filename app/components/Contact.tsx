@@ -25,7 +25,7 @@ const Contact = () => {
     <section id="contact" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
       <div className="container mx-auto px-6">
         {/* Section Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-16 scroll-fade-up">
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
             Let&apos;s Connect
           </h2>
@@ -37,7 +37,7 @@ const Contact = () => {
 
         <div className="max-w-5xl mx-auto grid md:grid-cols-5 gap-6">
           {/* Contact Form */}
-          <div className="md:col-span-3 bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60">
+          <div className="md:col-span-3 bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60 scroll-fade-left">
             <h3 className="text-lg font-bold text-white mb-6">Send a Message</h3>
 
             <form onSubmit={handleSubmit} className="space-y-4">
@@ -101,7 +101,7 @@ const Contact = () => {
           </div>
 
           {/* Right Side Info */}
-          <div className="md:col-span-2 space-y-4">
+          <div className="md:col-span-2 space-y-4 scroll-fade-right">
             {/* Contact Info */}
             <div className="bg-[#111111] rounded-2xl p-6 border border-gray-800/60">
               <div className="space-y-5">

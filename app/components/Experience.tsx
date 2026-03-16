@@ -113,7 +113,7 @@ const Experience = () => {
     <section id="experience" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
       <div className="container mx-auto px-6">
         {/* Section Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-16 scroll-fade-up">
           <span className="inline-block px-4 py-1.5 border border-cyan-500/30 text-cyan-400 rounded-full text-sm font-medium mb-6">
             Career Journey
           </span>
@@ -134,7 +134,7 @@ const Experience = () => {
           {/* Experience Cards */}
           <div className="space-y-6">
             {experiences.map((exp, index) => (
-              <div key={index} className="relative pl-14">
+              <div key={index} className="relative pl-14 scroll-fade-left">
                 {/* Timeline dot */}
                 <div className="absolute left-[14px] top-8 w-3 h-3 rounded-full bg-[#0a0a0a] border-2 border-cyan-500 z-10" />
 
@@ -209,7 +209,7 @@ const Experience = () => {
               Education
             </h3>
 
-            <div className="max-w-3xl mx-auto">
+            <div className="max-w-3xl mx-auto scroll-fade-up">
               <div className="bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
                 <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
                   <div>

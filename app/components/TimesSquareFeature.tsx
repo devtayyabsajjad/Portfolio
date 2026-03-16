@@ -9,7 +9,7 @@ const TimesSquareFeature = () => {
             <div className="container mx-auto px-6">
                 <div className="max-w-6xl mx-auto">
                     {/* Header */}
-                    <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 gap-6">
+                    <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 gap-6 scroll-fade-up">
                         <div className="flex items-start gap-4">
                             <Sparkles className="w-10 h-10 text-cyan-400 flex-shrink-0 mt-1" />
                             <div>
@@ -32,7 +32,7 @@ const TimesSquareFeature = () => {
                     </div>
 
                     {/* Bento Grid */}
-                    <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 h-auto lg:h-[600px]">
+                    <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 h-auto lg:h-[600px] scroll-fade-up">
                         {/* Main Feature - Left */}
                         <div className="lg:col-span-2 relative group overflow-hidden rounded-2xl border border-gray-800/60 bg-[#111111]">
                             <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />

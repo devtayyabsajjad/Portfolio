@@ -51,7 +51,7 @@ const TeachingMentorship = () => {
     <section id="teaching" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
       <div className="container mx-auto px-6">
         {/* Header */}
-        <div className="text-center mb-12">
+        <div className="text-center mb-12 scroll-fade-up">
           <span className="inline-block px-4 py-1.5 border border-cyan-500/30 text-cyan-400 rounded-full text-sm font-medium mb-6">
             Professional Educator
           </span>
@@ -66,7 +66,7 @@ const TeachingMentorship = () => {
         </div>
 
         {/* Stats */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mb-16">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mb-16 scroll-stagger">
           {teachingStats.map((stat, index) => (
             <div
               key={index}
@@ -85,7 +85,7 @@ const TeachingMentorship = () => {
           {roles.map((role, index) => (
             <div
               key={index}
-              className="bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300"
+              className="bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300 scroll-fade-up"
             >
               {/* Header */}
               <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-4">
