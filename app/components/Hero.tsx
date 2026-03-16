@@ -33,7 +33,7 @@ const Hero = () => {
           {/* Left Content */}
           <div className="flex-shrink-0 text-center lg:text-left lg:max-w-[50%]">
             {/* Name */}
-            <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-[8rem] xl:text-[9rem] font-bold leading-[0.92] mb-8 tracking-tight">
+            <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-[8rem] xl:text-[9rem] font-bold leading-[1.05] mb-8 tracking-tight">
               <span className="text-white block">Tayyab</span>
               <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent block">
                 Sajjad
@@ -59,7 +59,7 @@ const Hero = () => {
             {/* CTA Buttons */}
             <div className="flex flex-wrap justify-center lg:justify-start gap-4 mb-16">
               <a
-                href="https://drive.google.com/file/d/19wdRuynA-dkk_ex_bYbhqBPCKWe6hAbd/view?usp=sharing"
+                href="https://drive.google.com/file/d/1NiiRs0HOhrggrUYmz0SoSd0M2mQNt8WS/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-cyan-500 text-black font-semibold py-3.5 px-8 rounded-full hover:bg-cyan-400 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/25"
@@ -127,12 +127,18 @@ const Hero = () => {
         </div>
 
         {/* Scroll indicator - bottom center */}
-        <div className="hidden lg:flex flex-col items-center gap-2 absolute bottom-10 left-1/2 -translate-x-1/2">
-          <span className="text-[10px] text-gray-500 uppercase tracking-[0.25em]">Scroll to explore</span>
-          <div className="w-10 h-10 rounded-full border border-cyan-500/30 flex items-center justify-center">
+        <button
+          onClick={() => {
+            const nextSection = document.querySelector("section:nth-of-type(2)")
+            nextSection?.scrollIntoView({ behavior: "smooth" })
+          }}
+          className="hidden lg:flex flex-col items-center gap-2 absolute bottom-10 left-1/2 -translate-x-1/2 cursor-pointer group"
+        >
+          <span className="text-[10px] text-gray-500 uppercase tracking-[0.25em] group-hover:text-gray-400 transition-colors">Scroll to explore</span>
+          <div className="w-10 h-10 rounded-full border border-cyan-500/30 flex items-center justify-center group-hover:border-cyan-500/50 group-hover:bg-cyan-500/5 transition-all">
             <ArrowDown className="w-4 h-4 text-cyan-400 animate-bounce" />
           </div>
-        </div>
+        </button>
       </div>
     </section>
   )
