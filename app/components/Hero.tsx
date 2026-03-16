@@ -1,222 +1,136 @@
+"use client"
+
 import Image from "next/image"
-import TypewriterText from "./TypewriterText"
-import HeroBackground from "./HeroBackground"
-import { Brain, Code, Database, Lightbulb, School, PuzzleIcon } from "lucide-react"
+import { Github, Linkedin, Mail, ArrowDown } from "lucide-react"
+
+const KaggleIcon = ({ className }: { className?: string }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="currentColor">
+    <path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.281.18.046.149.034.238-.036.27l-6.555 6.344 6.836 8.507c.095.104.117.208.075.328z" />
+  </svg>
+)
+
+const TopmateIcon = ({ className }: { className?: string }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="currentColor">
+    <circle cx="12" cy="6" r="4" />
+    <path d="M12 12c-4.42 0-8 2.58-8 5.5V20h16v-2.5c0-2.92-3.58-5.5-8-5.5z" />
+  </svg>
+)
 
 const Hero = () => {
-  // Define all expertise areas with their icons and positions
-  const expertiseAreas = [
-    {
-      name: "Gen AI",
-      icon: <Lightbulb className="text-emerald-500" size={20} />,
-      bgColor: "bg-emerald-100",
-      textColor: "text-emerald-500",
-      position: "-top-4 left-1/4 -translate-x-1/2",
-      mobileHidden: false,
-    },
-    {
-      name: "AI & ML",
-      icon: <Brain className="text-green-500" size={20} />,
-      bgColor: "bg-green-100",
-      textColor: "text-green-500",
-      position: "-top-4 -right-4",
-      mobileHidden: false,
-    },
-    {
-      name: "Data Science",
-      icon: <Database className="text-purple-500" size={20} />,
-      bgColor: "bg-purple-100",
-      textColor: "text-purple-500",
-      position: "-bottom-4 -right-4",
-      mobileHidden: false,
-    },
-    {
-      name: "Web Dev",
-      icon: <Code className="text-blue-500" size={20} />,
-      bgColor: "bg-blue-100",
-      textColor: "text-blue-500",
-      position: "-bottom-4 left-1/4 -translate-x-1/2",
-      mobileHidden: false,
-    },
-    {
-      name: "Problem Solver",
-      icon: <PuzzleIcon className="text-amber-500" size={20} />,
-      bgColor: "bg-amber-100",
-      textColor: "text-amber-500",
-      position: "top-1/2 -translate-y-1/2 -left-32",
-      mobileHidden: true,
-    },
-    {
-      name: "Trainer",
-      icon: <School className="text-indigo-500" size={20} />,
-      bgColor: "bg-indigo-100",
-      textColor: "text-indigo-500",
-      position: "top-1/2 -translate-y-1/2 -right-24",
-      mobileHidden: true,
-    },
+  const socialLinks = [
+    { icon: Github, href: "https://github.com/devtayyabsajjad", label: "GitHub" },
+    { icon: Linkedin, href: "https://www.linkedin.com/in/devtayyabsajjad", label: "LinkedIn" },
+    { icon: KaggleIcon, href: "https://www.kaggle.com/devtayyabsajjad", label: "Kaggle" },
+    { icon: TopmateIcon, href: "https://topmate.io/tayyabsajjad", label: "Topmate" },
+    { icon: Mail, href: "mailto:devtayyabsajjad@gmail.com", label: "Email" },
   ]
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center py-20 px-6 overflow-hidden">
-      <HeroBackground />
+    <section className="min-h-screen flex items-center relative overflow-hidden bg-[#0a0a0a]">
+      <div className="container mx-auto px-6 lg:px-16 xl:px-20 pt-32 pb-16 relative z-10">
+        <div className="flex flex-col lg:flex-row items-center lg:items-center gap-16 lg:gap-0 lg:justify-between">
 
-      <div className="w-full max-w-6xl mx-auto">
-        {/* Mobile Layout */}
-        <div className="md:hidden flex flex-col items-center">
-          {/* Profile Image for Mobile */}
-          <div className="relative mb-8 mt-12">
-            {/* Glowing background effect */}
-            <div className="absolute inset-0 rounded-full bg-blue-400 opacity-70 blur-3xl"></div>
-            <div className="absolute inset-0 rounded-full bg-purple-400 opacity-50 blur-3xl -translate-x-5 translate-y-5"></div>
-            <div className="absolute inset-0 rounded-full bg-green-400 opacity-50 blur-3xl translate-x-5 translate-y-5"></div>
-
-            {/* Profile image */}
-            <div className="relative z-10 w-48 h-48 rounded-full overflow-hidden border-4 border-white shadow-xl">
-              <Image
-                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1725519960647-xrw3PDXs7jMkxDkebPS6IW1En4l2EY.jpeg"
-                alt="Tayyab Sajjad"
-                layout="fill"
-                objectFit="cover"
-                className="rounded-full"
-              />
-            </div>
-
-            {/* Mobile Expertise Badges - Positioned in a circle around the profile image */}
-            <div className="absolute -top-4 left-0 bg-white px-2 py-1 rounded-full shadow-lg flex items-center z-20">
-              <div className="w-6 h-6 bg-emerald-100 rounded-full flex items-center justify-center mr-1">
-                <Lightbulb className="text-emerald-500" size={14} />
-              </div>
-              <span className="font-medium text-gray-800 text-xs">Gen AI</span>
-            </div>
-
-            <div className="absolute -top-4 right-0 bg-white px-2 py-1 rounded-full shadow-lg flex items-center z-20">
-              <div className="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center mr-1">
-                <Brain className="text-green-500" size={14} />
-              </div>
-              <span className="font-medium text-gray-800 text-xs">AI & ML</span>
-            </div>
-
-            <div className="absolute -bottom-4 right-0 bg-white px-2 py-1 rounded-full shadow-lg flex items-center z-20">
-              <div className="w-6 h-6 bg-purple-100 rounded-full flex items-center justify-center mr-1">
-                <Database className="text-purple-500" size={14} />
-              </div>
-              <span className="font-medium text-gray-800 text-xs">Data Science</span>
-            </div>
-
-            <div className="absolute -bottom-4 left-0 bg-white px-2 py-1 rounded-full shadow-lg flex items-center z-20">
-              <div className="w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mr-1">
-                <Code className="text-blue-500" size={14} />
-              </div>
-              <span className="font-medium text-gray-800 text-xs">Web Dev</span>
-            </div>
-          </div>
-
-          {/* Text Content for Mobile */}
-          <div className="text-center">
-            <h1 className="text-3xl font-bold text-gray-900 leading-tight">
-              Let's Build <span className="text-blue-500">Innovative</span> Solutions Together
+          {/* Left Content */}
+          <div className="flex-shrink-0 text-center lg:text-left lg:max-w-[50%]">
+            {/* Name */}
+            <h1 className="text-7xl sm:text-8xl lg:text-[8rem] xl:text-[9rem] font-bold leading-[0.92] mb-8 tracking-tight">
+              <span className="text-white block">Tayyab</span>
+              <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent block">
+                Sajjad
+              </span>
             </h1>
 
-            <div className="mt-4 text-lg text-gray-600 flex justify-center">
-              <TypewriterText />
+            {/* Roles */}
+            <div className="flex flex-wrap justify-center lg:justify-start items-center gap-3 mb-7">
+              <span className="text-cyan-400 font-semibold text-[17px]">AI Engineer</span>
+              <span className="text-gray-600 text-xl">&bull;</span>
+              <span className="text-gray-500 text-[17px]">Hackathon Winner</span>
+              <span className="text-gray-600 text-xl">&bull;</span>
+              <span className="text-gray-500 text-[17px]">Tech Mentor</span>
             </div>
 
-            <p className="mt-4 text-sm text-gray-600 max-w-md mx-auto">
-              An IT professional and 4x Intel Hackathon winner with expertise in AI, ML, and full-stack development.
-              Transforming complex challenges into elegant, efficient solutions.
+            {/* Description */}
+            <p className="text-gray-500 text-[17px] max-w-[480px] mx-auto lg:mx-0 mb-10 leading-[1.7]">
+              Software Engineer @SAJCO | AI & ML Engineer | GenAI Specialist |
+              Full Stack Developer | 4x Intl Hackathon Winner @lablab.ai |
+              CS50x Harvard Puzzle Day Winner | Global Competitor | Topmate Top 1%
             </p>
 
-            <div className="mt-6 flex flex-wrap justify-center gap-4">
+            {/* CTA Buttons */}
+            <div className="flex flex-wrap justify-center lg:justify-start gap-4 mb-16">
+              <a
+                href="https://drive.google.com/file/d/19wdRuynA-dkk_ex_bYbhqBPCKWe6hAbd/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-cyan-500 text-black font-semibold py-3.5 px-8 rounded-full hover:bg-cyan-400 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/25"
+              >
+                Download Resume
+              </a>
               <a
                 href="https://topmate.io/tayyabsajjad"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-2.5 bg-blue-500 text-white font-medium rounded-full hover:bg-blue-600 transition-colors text-sm"
+                className="inline-flex items-center gap-2 text-cyan-400 font-semibold py-3.5 px-8 rounded-full border border-cyan-500/30 hover:bg-cyan-400 hover:text-black hover:border-cyan-400 hover:shadow-lg hover:shadow-cyan-400/25 transition-all duration-300"
               >
-                Let's Talk
+                Book a Call
               </a>
-              <a
-                href="#projects"
-                className="px-6 py-2.5 border border-gray-300 text-gray-700 font-medium rounded-full hover:bg-gray-100 transition-colors text-sm"
-              >
-                View Projects
-              </a>
+            </div>
+
+            {/* Social Links */}
+            <div className="flex justify-center lg:justify-start items-center gap-4">
+              <span className="text-sm text-gray-600">Connect:</span>
+              {socialLinks.map((social) => (
+                <a
+                  key={social.label}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-11 h-11 rounded-full border border-gray-800 flex items-center justify-center text-gray-600 hover:text-cyan-400 hover:border-cyan-500/40 hover:bg-cyan-500/5 transition-all duration-300"
+                  aria-label={social.label}
+                >
+                  <social.icon className="w-[18px] h-[18px]" />
+                </a>
+              ))}
+            </div>
+          </div>
+
+          {/* Right Content - Profile Image */}
+          <div className="relative flex-shrink-0">
+            {/* Soft cyan ambient glow behind image */}
+            <div className="absolute -inset-16 bg-cyan-500/[0.07] rounded-full blur-[80px]" />
+
+            {/* Image wrapper */}
+            <div className="relative w-[300px] h-[380px] sm:w-[340px] sm:h-[420px] lg:w-[380px] lg:h-[470px] xl:w-[400px] xl:h-[500px]">
+              {/* Cyan gradient border glow */}
+              <div className="absolute -inset-[1.5px] rounded-[1.4rem] bg-gradient-to-b from-cyan-400/40 via-cyan-500/20 to-cyan-600/5" />
+
+              {/* Image */}
+              <div className="relative w-full h-full rounded-[1.3rem] overflow-hidden bg-[#111]">
+                <Image
+                  src="https://media.licdn.com/dms/image/v2/D5603AQEFoBGgNLcXoQ/profile-displayphoto-scale_400_400/B56ZkVTF2wG0Ak-/0/1756998951057?e=1775088000&v=beta&t=qD4y5hF_7DaogmiHmTPX1cGMJm-jumDMrbDO9pcOyeE"
+                  alt="Tayyab Sajjad"
+                  fill
+                  className="object-cover object-top"
+                  priority
+                  sizes="(max-width: 640px) 300px, (max-width: 1024px) 340px, 400px"
+                />
+                {/* Bottom fade into background */}
+                <div className="absolute bottom-0 left-0 right-0 h-1/3 bg-gradient-to-t from-[#0a0a0a] via-[#0a0a0a]/50 to-transparent" />
+              </div>
+
+              {/* Badge overlapping bottom of image */}
+              <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 z-10 bg-[#181818]/90 backdrop-blur-sm text-white px-5 py-2.5 rounded-xl text-sm font-medium border border-cyan-500/20 whitespace-nowrap shadow-xl shadow-black/30">
+                4x Hackathon <span className="text-cyan-400 font-semibold">Winner</span>
+              </div>
             </div>
           </div>
         </div>
 
-        {/* Desktop Layout */}
-        <div className="hidden md:grid md:grid-cols-2 gap-8 min-h-[80vh]">
-          {/* Left Content */}
-          <div className="flex flex-col justify-center p-8 lg:p-16">
-            <h1 className="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-900 leading-tight">
-              Let's Build <span className="text-blue-500">Innovative</span> Solutions Together
-            </h1>
-
-            <div className="mt-6 text-xl text-gray-600">
-              <TypewriterText />
-            </div>
-
-            <p className="mt-6 text-base text-gray-600">
-              An IT professional and 4x Intel Hackathon winner with expertise in AI, ML, and full-stack development.
-              Transforming complex challenges into elegant, efficient solutions.
-            </p>
-
-            <div className="mt-8 flex flex-wrap gap-4">
-              <a
-                href="https://topmate.io/tayyabsajjad"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-6 py-3 bg-blue-500 text-white font-medium rounded-full hover:bg-blue-600 transition-colors"
-              >
-                Let's Talk
-              </a>
-              <a
-                href="#projects"
-                className="px-6 py-3 border border-gray-300 text-gray-700 font-medium rounded-full hover:bg-gray-100 transition-colors"
-              >
-                View Projects
-              </a>
-            </div>
-          </div>
-
-          {/* Right Content - Image with Glowing Effect */}
-          <div className="relative flex items-center justify-center p-8">
-            {/* Profile Image with Glowing Effect */}
-            <div className="relative group">
-              {/* Glowing background effect - increased opacity in static mode */}
-              <div className="absolute inset-0 rounded-full bg-blue-400 opacity-70 blur-3xl group-hover:opacity-80 group-hover:blur-4xl transition-all duration-500 scale-85 group-hover:scale-100"></div>
-              <div className="absolute inset-0 rounded-full bg-purple-400 opacity-50 blur-3xl group-hover:opacity-60 group-hover:blur-4xl transition-all duration-500 scale-90 group-hover:scale-110 -translate-x-10 translate-y-10"></div>
-              <div className="absolute inset-0 rounded-full bg-green-400 opacity-50 blur-3xl group-hover:opacity-60 group-hover:blur-4xl transition-all duration-500 scale-90 group-hover:scale-110 translate-x-10 translate-y-10"></div>
-
-              {/* Profile image */}
-              <div className="relative z-10 w-64 h-64 lg:w-80 lg:h-80 rounded-full overflow-hidden border-4 border-white shadow-xl">
-                <Image
-                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1725519960647-xrw3PDXs7jMkxDkebPS6IW1En4l2EY.jpeg"
-                  alt="Tayyab Sajjad"
-                  layout="fill"
-                  objectFit="cover"
-                  className="rounded-full"
-                />
-              </div>
-
-              {/* Expertise Area Badges */}
-              {expertiseAreas.map((area, index) => (
-                <div
-                  key={index}
-                  className={`absolute ${area.position} bg-white px-3 md:px-4 py-2 rounded-full shadow-lg flex items-center transition-transform duration-300 hover:scale-110 z-20 ${
-                    area.mobileHidden ? "hidden md:flex" : "flex"
-                  }`}
-                >
-                  <div
-                    className={`w-7 md:w-8 h-7 md:h-8 ${area.bgColor} rounded-full flex items-center justify-center mr-2`}
-                  >
-                    {area.icon}
-                  </div>
-                  <span className={`font-medium text-gray-800 text-sm md:text-base`}>{area.name}</span>
-                </div>
-              ))}
-            </div>
+        {/* Scroll indicator - bottom center */}
+        <div className="hidden lg:flex flex-col items-center gap-2 absolute bottom-10 left-1/2 -translate-x-1/2">
+          <span className="text-[10px] text-gray-500 uppercase tracking-[0.25em]">Scroll to explore</span>
+          <div className="w-10 h-10 rounded-full border border-cyan-500/30 flex items-center justify-center">
+            <ArrowDown className="w-4 h-4 text-cyan-400 animate-bounce" />
           </div>
         </div>
       </div>

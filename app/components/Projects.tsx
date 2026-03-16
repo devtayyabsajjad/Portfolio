@@ -1,25 +1,52 @@
 "use client"
 
-import { useState, useRef, useEffect } from "react"
 import Image from "next/image"
-import { ExternalLink, GitlabIcon as GitHub } from "lucide-react"
+import { ExternalLink, Github, Sparkles } from "lucide-react"
 
 const Projects = () => {
-  const [isPaused, setIsPaused] = useState(false)
-  const containerRef = useRef<HTMLDivElement>(null)
-  const firstRowRef = useRef<HTMLDivElement>(null)
-  const secondRowRef = useRef<HTMLDivElement>(null)
-
   const projects = [
     {
       name: "Human to Mars",
-      description:
-        "Innovative project exploring human colonization of Mars, addressing challenges in space travel and habitation.",
-      technologies: ["Space Tech", "AI", "Sustainability"],
+      description: "AI-powered portal showcasing Mars exploration with real-time NASA data and interactive learning tools.",
+      technologies: ["Groq LLaMA", "NASA APIs", "Streamlit", "Python"],
       github: "https://github.com/devtayyabsajjad/Humans-to-Mars",
-      demo: "https://marsapp.streamlit.app/",
-      image:
-        "https://cdn.leonardo.ai/users/b4c44e11-8cc9-4c47-b084-cded305deb9e/generations/4c1a6173-6357-4d41-8ae2-ff50c3fdbdb4/AlbedoBase_XL_A_highresolution_photorealistic_landscape_of_the_0.jpg",
+      demo: "https://lablab.ai/ai-hackathons/aistronauts-space-agents-on-a-mission/default/humans-to-mars",
+      image: "https://cdn.leonardo.ai/users/b4c44e11-8cc9-4c47-b084-cded305deb9e/generations/4c1a6173-6357-4d41-8ae2-ff50c3fdbdb4/AlbedoBase_XL_A_highresolution_photorealistic_landscape_of_the_0.jpg",
+      badge: "2nd Place - Lablab.ai",
+      category: "AI/ML",
+      featured: true,
+    },
+    {
+      name: "Period Care",
+      description: "Women's health platform offering personalized support across menstrual phases with AI features.",
+      technologies: ["React.js", "AI", "Replit", "Cursor"],
+      github: "https://github.com/devtayyabsajjad/PeriodCare",
+      demo: "https://lablab.ai/event/replit-and-cursor-hackathon/b-taji-force/period-care",
+      image: "https://cdn.leonardo.ai/users/7e9e2c74-137e-4d06-ad43-401a2a0c7509/generations/84aad215-37ab-4251-8721-0ca67fee7efe/AlbedoBase_XL_Period_Care_Empowering_Womens_Health_Delicately_2.jpg",
+      badge: "1st Place - Lablab.ai",
+      category: "Full-Stack",
+      featured: true,
+    },
+    {
+      name: "Dr. Well",
+      description: "AI-powered virtual health assistant for patient monitoring and personalized recommendations.",
+      technologies: ["Python", "Streamlit", "OpenAI GPT-4"],
+      github: "https://github.com/devtayyabsajjad/dr_well",
+      demo: "https://drwell.streamlit.app/",
+      image: "https://cdn.leonardo.ai/users/7e9e2c74-137e-4d06-ad43-401a2a0c7509/generations/81b8f0e2-a218-4d2b-8b25-a5a9caab3a6a/AlbedoBase_XL_DrWell_an_innovative_AIpowered_health_dashboard_0.jpg",
+      badge: "1st Place - Pak Angels",
+      category: "AI/ML",
+      featured: true,
+    },
+    {
+      name: "EduNexus 2.0",
+      description: "AI-powered educational platform using IBM Watson Assistant for personalized learning.",
+      technologies: ["IBM Watson", "Hugging Face", "Streamlit"],
+      github: "https://github.com/devtayyabsajjad/EDUNEXUS-2.0",
+      demo: "https://edunexus-2.streamlit.app/",
+      image: "https://cdn.leonardo.ai/users/b4c44e11-8cc9-4c47-b084-cded305deb9e/generations/ee97b67e-ab31-4329-8bc2-6e23bf3d86ef/AlbedoBase_XL_A_futuristic_digital_painting_of_an_AIpowered_vi_2.jpg",
+      category: "AI/ML",
+      featured: false,
     },
     {
       name: "AI Post Creator",
@@ -27,44 +54,9 @@ const Projects = () => {
       technologies: ["Python", "Streamlit", "AI", "API"],
       github: "https://github.com/muhammadibrahim313/AI-Post-Creator2",
       demo: "https://ai-post-creator2-btaji.streamlit.app/",
-      image:
-        "https://cdn.leonardo.ai/users/b4c44e11-8cc9-4c47-b084-cded305deb9e/generations/1854a608-378e-46f4-ae14-dcf1a5a17170/AlbedoBase_XL_A_visually_striking_banner_image_for_the_AI_Post_0.jpg",
-    },
-    {
-      name: "EduNexus 2.0",
-      description: "AI-powered educational platform integrating IBM Watson Assistant for personalized learning.",
-      technologies: ["IBM Watson", "AI", "NLP"],
-      github: "https://github.com/devtayyabsajjad/EDUNEXUS-2.0",
-      demo: "https://edunexus-2.streamlit.app/",
-      image:
-        "https://cdn.leonardo.ai/users/b4c44e11-8cc9-4c47-b084-cded305deb9e/generations/ee97b67e-ab31-4329-8bc2-6e23bf3d86ef/AlbedoBase_XL_A_futuristic_digital_painting_of_an_AIpowered_vi_2.jpg",
-    },
-    {
-      name: "GovEase",
-      description: "A platform connecting citizens with essential government information and services.",
-      technologies: ["AI", "Python", "Streamlit"],
-      github: "https://github.com/devtayyabsajjad/Llama_impact-3.2",
-      demo: "https://llamaimpact-32-gjlgkbvyt5hsgjnay5yawz.streamlit.app/",
-      image:
-        "https://cdn.leonardo.ai/users/b4c44e11-8cc9-4c47-b084-cded305deb9e/generations/45551569-3c97-4c98-824d-6421aa9bd6dc/AlbedoBase_XL_A_modern_visually_appealing_and_minimalist_desig_2.jpg",
-    },
-    {
-      name: "WP Maintenance Pro",
-      description: "WordPress plugin for streamlined site maintenance with customization options.",
-      technologies: ["PHP", "WordPress", "MySQL"],
-      github: "https://github.com/devtayyabsajjad/WP-Maintenance-Pro",
-      demo: "https://drive.google.com/file/d/1JwX1-eXP11RwX_6MLHP37jlweTXAobxb/view?usp=sharing",
-      image:
-        "https://cdn.leonardo.ai/users/d5ae6db6-c0db-4343-994e-994a0edd0dde/generations/2e811366-b9bf-4184-98ea-046042598e66/AlbedoBase_XL_A_clean_modern_and_wellbalanced_interface_for_th_0.jpg",
-    },
-    {
-      name: "Pulse and Prism",
-      description: "Automates creation of high-quality, short-form video content for social media platforms.",
-      technologies: ["AI", "Video Production", "NLP"],
-      github: "https://github.com/bilal77511/aria-and-allegro-hackathon",
-      demo: "https://pulse-and-prism.streamlit.app/",
-      image:
-        "https://cdn.leonardo.ai/users/d5ae6db6-c0db-4343-994e-994a0edd0dde/generations/eeed2be3-8344-46f4-ad55-e4ee41d718eb/AlbedoBase_XL_A_sleek_and_modern_interface_for_the_Pulse_and_P_0.jpg",
+      image: "https://cdn.leonardo.ai/users/b4c44e11-8cc9-4c47-b084-cded305deb9e/generations/1854a608-378e-46f4-ae14-dcf1a5a17170/AlbedoBase_XL_A_visually_striking_banner_image_for_the_AI_Post_0.jpg",
+      category: "Agentic AI",
+      featured: false,
     },
     {
       name: "Legal Buddy",
@@ -72,194 +64,117 @@ const Projects = () => {
       technologies: ["AI", "NLP", "OCR", "MongoDB"],
       github: "https://github.com/Ahmad-Fakhar/LegalBuddy_o1",
       demo: "https://legalbuddyo1.streamlit.app/",
-      image:
-        "https://cdn.leonardo.ai/users/7e9e2c74-137e-4d06-ad43-401a2a0c7509/generations/eda32864-8859-4a7c-81f6-b6924c9e62d0/AlbedoBase_XL_A_technologically_advanced_Legal_Buddy_case_anal_0.jpg",
-    },
-    {
-      name: "DataVue",
-      description: "AI-powered data science platform simplifying EDA and data cleaning.",
-      technologies: ["Python", "AI", "Data Science", "Streamlit"],
-      github: "https://github.com/muhammadibrahim313/DataVue",
-      demo: "https://data-vue.streamlit.app/",
-      image:
-        "https://cdn.leonardo.ai/users/7e9e2c74-137e-4d06-ad43-401a2a0c7509/generations/06f097ca-282e-4be2-8174-9fc5dfc6745d/AlbedoBase_XL_A_clean_intuitive_interface_for_the_DataVue_plat_0.jpg",
-    },
-    {
-      name: "Period Care",
-      description: "Holistic health platform supporting menstrual cycle with personalized insights.",
-      technologies: ["React", "Next.js", "Firebase", "Google Maps API"],
-      github: "https://github.com/devtayyabsajjad/PeriodCare",
-      demo: "https://lablab.ai/event/replit-and-cursor-hackathon/b-taji-force/period-care",
-      image:
-        "https://cdn.leonardo.ai/users/7e9e2c74-137e-4d06-ad43-401a2a0c7509/generations/84aad215-37ab-4251-8721-0ca67fee7efe/AlbedoBase_XL_Period_Care_Empowering_Womens_Health_Delicately_2.jpg",
-    },
-    {
-      name: "Dr.Well",
-      description: "AI-powered health dashboard for tracking vital health metrics.",
-      technologies: ["Python", "Streamlit", "AI"],
-      github: "https://github.com/devtayyabsajjad/dr_well",
-      demo: "https://drwell.streamlit.app/",
-      image:
-        "https://cdn.leonardo.ai/users/7e9e2c74-137e-4d06-ad43-401a2a0c7509/generations/81b8f0e2-a218-4d2b-8b25-a5a9caab3a6a/AlbedoBase_XL_DrWell_an_innovative_AIpowered_health_dashboard_0.jpg",
+      image: "https://cdn.leonardo.ai/users/7e9e2c74-137e-4d06-ad43-401a2a0c7509/generations/eda32864-8859-4a7c-81f6-b6924c9e62d0/AlbedoBase_XL_A_technologically_advanced_Legal_Buddy_case_anal_0.jpg",
+      category: "Full-Stack",
+      featured: false,
     },
   ]
 
-  // For mobile, display projects in a grid instead of scrolling rows
-  const isMobile = typeof window !== "undefined" && window.innerWidth < 768
-
-  // Split projects into two rows for desktop
-  const firstRowProjects = projects.slice(0, Math.ceil(projects.length / 2))
-  const secondRowProjects = projects.slice(Math.ceil(projects.length / 2))
-
-  useEffect(() => {
-    // Only apply scrolling effect on desktop
-    if (isMobile) return
-
-    const container = containerRef.current
-    const firstRow = firstRowRef.current
-    const secondRow = secondRowRef.current
-
-    if (container && firstRow && secondRow) {
-      let animationFrameId: number
-      let lastScrollPos = 0
-
-      const animate = () => {
-        if (!isPaused) {
-          const currentScrollLeft = container.scrollLeft
-          const maxScroll = container.scrollWidth - container.clientWidth
-
-          if (currentScrollLeft !== lastScrollPos) {
-            // User is scrolling
-            lastScrollPos = currentScrollLeft
-          } else {
-            // Auto-scroll
-            container.scrollLeft += 1
-            if (container.scrollLeft >= maxScroll) {
-              container.scrollLeft = 0
-            }
-          }
-        }
-        animationFrameId = requestAnimationFrame(animate)
-      }
-
-      animate()
-
-      const handleMouseEnter = () => setIsPaused(true)
-      const handleMouseLeave = () => setIsPaused(false)
-
-      container.addEventListener("mouseenter", handleMouseEnter)
-      container.addEventListener("mouseleave", handleMouseLeave)
-
-      return () => {
-        cancelAnimationFrame(animationFrameId)
-        container.removeEventListener("mouseenter", handleMouseEnter)
-        container.removeEventListener("mouseleave", handleMouseLeave)
-      }
-    }
-  }, [isPaused, isMobile])
-
-  const ProjectCard = ({ project }: { project: (typeof projects)[0] }) => (
-    <div className="w-full sm:w-[350px] md:w-[400px] flex-shrink-0 px-4 mb-8">
-      <div className="relative group h-full">
-        <div className="absolute inset-0 bg-blue-300 opacity-0 group-hover:opacity-75 transition-opacity duration-300 blur-xl rounded-2xl"></div>
-        <div className="bg-white p-4 sm:p-6 rounded-2xl shadow-sm relative z-10 transition-all duration-300 group-hover:shadow-lg h-full flex flex-col">
-          <div className="mb-4 relative h-[180px] sm:h-[200px] md:h-[225px] rounded-xl overflow-hidden bg-gray-100">
-            <Image src={project.image || "/placeholder.svg"} alt={project.name} layout="fill" objectFit="cover" />
-          </div>
-          <h3 className="text-lg sm:text-xl font-semibold mb-2 text-gray-900">{project.name}</h3>
-          <p className="text-gray-600 mb-4 flex-grow text-xs sm:text-sm line-clamp-2">{project.description}</p>
-          <div className="flex flex-wrap gap-2 mb-4">
-            {project.technologies.slice(0, 3).map((tech, techIndex) => (
-              <span
-                key={techIndex}
-                className={`px-2 sm:px-3 py-1 rounded-full text-xs font-medium ${
-                  techIndex < 2 ? "bg-blue-100 text-blue-700" : "bg-green-100 text-green-700"
-                }`}
-              >
-                {tech}
-              </span>
-            ))}
-            {project.technologies.length > 3 && (
-              <span className="bg-gray-100 text-gray-700 px-2 sm:px-3 py-1 rounded-full text-xs font-medium">
-                +{project.technologies.length - 3}
-              </span>
-            )}
-          </div>
-          <div className="flex space-x-4">
-            <a
-              href={project.demo}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center text-blue-500 hover:text-blue-600 text-xs sm:text-sm font-medium"
-            >
-              <ExternalLink size={16} className="mr-1" /> Demo
-            </a>
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center text-blue-500 hover:text-blue-600 text-xs sm:text-sm font-medium"
-            >
-              <GitHub size={16} className="mr-1" /> Code
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  )
-
   return (
-    <section id="projects" className="py-16 sm:py-20 px-4 sm:px-6 bg-white overflow-hidden">
-      <div className="container mx-auto">
-        <h2 className="text-2xl sm:text-3xl font-bold mb-6 sm:mb-8 text-center text-gray-900">Projects</h2>
-
-        {/* Mobile view - Grid layout */}
-        <div className="md:hidden grid grid-cols-1 sm:grid-cols-2 gap-6">
-          {projects.slice(0, 6).map((project, index) => (
-            <ProjectCard key={`mobile-${index}`} project={project} />
-          ))}
+    <section id="projects" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
+      <div className="container mx-auto px-6">
+        {/* Section Header */}
+        <div className="text-center mb-16">
+          <span className="inline-block px-4 py-1.5 border border-cyan-500/30 text-cyan-400 rounded-full text-sm font-medium mb-6">
+            Featured Projects
+          </span>
+          <h2 className="text-4xl sm:text-5xl font-bold mb-4">
+            <span className="text-white">Creative </span>
+            <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent">Solutions</span>
+          </h2>
+          <p className="text-gray-500 max-w-2xl mx-auto">
+            A showcase of innovative solutions and cutting-edge technologies
+          </p>
         </div>
 
-        {/* Desktop view - Scrolling rows */}
-        <div className="hidden md:block">
-          <div
-            ref={containerRef}
-            className="overflow-x-auto scrollbar-hide"
-            style={{
-              scrollbarWidth: "none",
-              msOverflowStyle: "none",
-            }}
-          >
-            <div className="inline-flex">
-              {/* First row - scrolls left to right */}
-              <div className="mb-8">
-                <div ref={firstRowRef} className="flex">
-                  {[...firstRowProjects, ...firstRowProjects].map((project, index) => (
-                    <ProjectCard key={`row1-${index}`} project={project} />
-                  ))}
+        {/* Projects Grid */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto">
+          {projects.map((project, index) => (
+            <div
+              key={index}
+              className="group bg-[#111111] rounded-2xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300"
+            >
+              {/* Image */}
+              <div className="relative h-44 overflow-hidden">
+                <Image
+                  src={project.image}
+                  alt={project.name}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#111111] via-transparent to-transparent" />
+
+                {/* Category badge */}
+                <div className="absolute top-3 right-3">
+                  <span className="px-2.5 py-1 bg-cyan-500/20 backdrop-blur-sm text-cyan-300 text-xs font-medium rounded-md border border-cyan-500/20">
+                    {project.category}
+                  </span>
                 </div>
+
+                {/* Winner badge */}
+                {project.badge && (
+                  <div className="absolute top-3 left-3 flex items-center gap-1 px-2.5 py-1 bg-amber-500/20 backdrop-blur-sm text-amber-300 text-xs font-medium rounded-md border border-amber-500/20">
+                    <Sparkles className="w-3 h-3" />
+                    {project.badge}
+                  </div>
+                )}
               </div>
 
-              {/* Second row - scrolls right to left */}
-              <div>
-                <div ref={secondRowRef} className="flex">
-                  {[...secondRowProjects, ...secondRowProjects].map((project, index) => (
-                    <ProjectCard key={`row2-${index}`} project={project} />
+              {/* Content */}
+              <div className="p-5">
+                <h3 className="text-lg font-bold text-white mb-2">{project.name}</h3>
+                <p className="text-gray-500 text-sm mb-4 line-clamp-2">{project.description}</p>
+
+                {/* Technologies */}
+                <div className="flex flex-wrap gap-1.5 mb-4">
+                  {project.technologies.slice(0, 3).map((tech, techIndex) => (
+                    <span
+                      key={techIndex}
+                      className="px-2.5 py-1 bg-[#1a1a1a] text-gray-400 rounded-md text-xs border border-gray-800/60"
+                    >
+                      {tech}
+                    </span>
                   ))}
+                </div>
+
+                {/* Action buttons */}
+                <div className="flex gap-2">
+                  {project.demo && (
+                    <a
+                      href={project.demo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 bg-cyan-500 text-black text-sm font-medium rounded-lg hover:bg-cyan-400 transition-colors"
+                    >
+                      <ExternalLink className="w-3.5 h-3.5" />
+                      Live Demo
+                    </a>
+                  )}
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 border border-gray-700 text-gray-300 text-sm font-medium rounded-lg hover:border-gray-600 hover:text-white transition-colors"
+                  >
+                    <Github className="w-3.5 h-3.5" />
+                    Source
+                  </a>
                 </div>
               </div>
             </div>
-          </div>
+          ))}
         </div>
 
-        <div className="mt-8 sm:mt-12 text-center">
+        {/* CTA */}
+        <div className="mt-16 text-center">
           <a
             href="https://github.com/devtayyabsajjad"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 sm:py-3 px-4 sm:px-6 rounded-full transition-colors text-sm sm:text-base"
+            className="inline-flex items-center gap-2 px-6 py-3 border border-cyan-500/30 text-cyan-400 font-medium rounded-full hover:bg-cyan-500/10 transition-all duration-300 text-sm"
           >
-            See More Projects on GitHub
+            View All Projects
+            <ExternalLink className="w-3.5 h-3.5" />
           </a>
         </div>
       </div>

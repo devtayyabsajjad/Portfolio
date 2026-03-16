@@ -1,87 +1,98 @@
+"use client"
+
+import { Code, Database, Brain, Cloud, Server, Wrench, Users, Sparkles } from "lucide-react"
+
 const Skills = () => {
   const skillCategories = [
     {
       name: "Programming Languages",
-      skills: ["Python", "C++", "HTML5", "CSS", "JavaScript"],
+      icon: Code,
+      skills: ["C", "C++", "Python", "JavaScript"],
     },
     {
-      name: "Data Science & ML",
-      skills: ["NumPy", "Pandas", "Matplotlib", "Seaborn", "scikit-learn", "TensorFlow", "PyTorch", "Keras", "OpenCV"],
+      name: "Backend Development",
+      icon: Server,
+      skills: ["Python", "FastAPI", "Flask", "Streamlit"],
+    },
+    {
+      name: "AI & Generative AI",
+      icon: Sparkles,
+      skills: ["Generative AI", "LLMs", "LangGraph", "Agentic AI"],
+    },
+    {
+      name: "Machine Learning",
+      icon: Brain,
+      skills: ["TensorFlow", "Keras", "OpenCV", "scikit-learn", "PyTorch"],
     },
     {
       name: "Large Language Models",
-      skills: ["LLaMA", "Claude", "GPT-4", "OpenAI API", "Hugging Face Transformers"],
+      icon: Sparkles,
+      skills: ["LLaMA", "Claude", "GPT-4", "OpenAI API", "Hugging Face"],
     },
     {
-      name: "Design & Development Tools",
-      skills: ["VS Code", "Cursor", "Android Studio", "Anaconda", "Jupyter Notebook", "Figma", "Canva"],
+      name: "Databases",
+      icon: Database,
+      skills: ["MySQL", "Supabase", "MongoDB"],
     },
     {
-      name: "Technologies & Frameworks",
-      skills: ["GitHub", "WordPress", "Elementor", "Flask", "Django", "Streamlit", "Gradio"],
+      name: "DevOps & Cloud",
+      icon: Cloud,
+      skills: ["Git", "GitHub", "Docker", "Microsoft Azure"],
     },
     {
-      name: "LLMs & Conversational Agents",
-      skills: [
-        "Integration & optimization of large language models",
-        "Prompt engineering & multi-turn dialogue design",
-        "Natural language understanding & contextual awareness",
-        "Voice assistant integration & chatbot automation",
-      ],
-    },
-    {
-      name: "Generative AI & Fine-Tuning",
-      skills: [
-        "Generative AI applications",
-        "Fine-tuning techniques for custom solutions",
-        "Retrieval-Augmented Generation (RAG)",
-        "Model training, domain adaptation & performance evaluation",
-      ],
-    },
-    {
-      name: "Technical Writing",
-      skills: [
-        "In-depth articles on Data Science",
-        "Machine Learning model explanations",
-        "Generative AI tutorials",
-        "Code-based walkthroughs",
-        "SEO-optimized blog writing",
-      ],
+      name: "Tools & Frameworks",
+      icon: Wrench,
+      skills: ["VS Code", "Cursor", "Jupyter", "Gradio"],
     },
     {
       name: "Soft Skills",
-      skills: [
-        "Communication",
-        "Leadership",
-        "Teamwork",
-        "Adaptability",
-        "Problem-Solving",
-        "Time Management",
-        "Creativity",
-      ],
+      icon: Users,
+      skills: ["Leadership", "Mentorship", "Problem-Solving", "Communication"],
     },
   ]
 
   return (
-    <section id="skills" className="py-16 sm:py-20 px-4 sm:px-6 bg-gray-100">
-      <div className="container mx-auto">
-        <h2 className="text-2xl sm:text-3xl font-bold mb-6 sm:mb-8 text-center text-gray-900">Skills</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
+    <section id="skills" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
+      <div className="container mx-auto px-6">
+        {/* Section Header */}
+        <div className="text-center mb-16">
+          <span className="inline-block px-4 py-1.5 border border-cyan-500/30 text-cyan-400 rounded-full text-sm font-medium mb-6">
+            Technical Expertise
+          </span>
+          <h2 className="text-4xl sm:text-5xl font-bold mb-4">
+            <span className="text-white">Technologies I </span>
+            <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent">Master</span>
+          </h2>
+          <p className="text-gray-500 max-w-2xl mx-auto">
+            A comprehensive toolkit for building intelligent, scalable solutions
+          </p>
+        </div>
+
+        {/* Skills Grid */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto">
           {skillCategories.map((category, index) => (
-            <div key={index} className="relative group">
-              <div className="absolute inset-0 bg-blue-300 opacity-0 group-hover:opacity-75 transition-opacity duration-300 blur-xl rounded-3xl"></div>
-              <div className="bg-white p-4 sm:p-6 rounded-3xl shadow-lg relative z-10 transition-all duration-300 group-hover:shadow-2xl">
-                <h3 className="text-lg sm:text-xl font-semibold mb-3 sm:mb-4 text-gray-900">{category.name}</h3>
-                <div className="flex flex-wrap gap-1.5 sm:gap-2">
-                  {category.skills.map((skill, skillIndex) => (
-                    <span
-                      key={skillIndex}
-                      className="bg-blue-100 text-blue-800 px-2 sm:px-3 py-1 rounded-full text-xs sm:text-sm"
-                    >
-                      {skill}
-                    </span>
-                  ))}
+            <div
+              key={index}
+              className="group bg-[#111111] rounded-2xl p-6 border border-gray-800/60 hover:border-gray-700 transition-all duration-300"
+            >
+              {/* Header */}
+              <div className="flex items-center gap-3 mb-5">
+                <div className="w-10 h-10 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center group-hover:bg-cyan-500/20 transition-colors">
+                  <category.icon className="w-5 h-5 text-cyan-400" />
                 </div>
+                <h3 className="font-semibold text-white">{category.name}</h3>
+              </div>
+
+              {/* Skills Tags */}
+              <div className="flex flex-wrap gap-2">
+                {category.skills.map((skill, skillIndex) => (
+                  <span
+                    key={skillIndex}
+                    className="px-3 py-1.5 bg-[#1a1a1a] text-gray-400 rounded-lg text-sm border border-gray-800/60 hover:text-white hover:border-gray-700 transition-colors cursor-default"
+                  >
+                    {skill}
+                  </span>
+                ))}
               </div>
             </div>
           ))}
