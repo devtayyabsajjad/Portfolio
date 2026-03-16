@@ -63,7 +63,7 @@ const TimesSquareFeature = () => {
                         {/* Right Column - Stacked */}
                         <div className="flex flex-col gap-4 h-full">
                             {/* Top Card */}
-                            <div className="flex-1 relative group overflow-hidden rounded-2xl border border-gray-800/60 bg-[#111111] min-h-[250px]">
+                            <div className="flex-1 relative group overflow-hidden rounded-2xl border border-gray-800/60 bg-[#111111] min-h-[180px] sm:min-h-[250px]">
                                 <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/50 to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
                                 <Image
                                     src="/times-square/7.png"
@@ -74,7 +74,7 @@ const TimesSquareFeature = () => {
                             </div>
 
                             {/* Bottom Card */}
-                            <div className="flex-1 relative group overflow-hidden rounded-2xl border border-gray-800/60 bg-[#111111] min-h-[250px]">
+                            <div className="flex-1 relative group overflow-hidden rounded-2xl border border-gray-800/60 bg-[#111111] min-h-[180px] sm:min-h-[250px]">
                                 <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/50 to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
                                 <Image
                                     src="/times-square/7_1.png"

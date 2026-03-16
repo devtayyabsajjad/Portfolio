@@ -66,7 +66,7 @@ const HackathonWinners = () => {
               className="group bg-[#111111] rounded-2xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300"
             >
               {/* Image */}
-              <div className="relative h-40 overflow-hidden">
+              <div className="relative h-32 sm:h-40 overflow-hidden">
                 <Image
                   src={hack.image}
                   alt={hack.name}

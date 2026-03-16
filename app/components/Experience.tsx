@@ -172,10 +172,10 @@ const Experience = () => {
                   </div>
 
                   {/* Description */}
-                  <p className="text-gray-400 text-sm mb-4 ml-[52px]">{exp.description}</p>
+                  <p className="text-gray-400 text-sm mb-4 ml-0 sm:ml-[52px]">{exp.description}</p>
 
                   {/* Key Responsibilities */}
-                  <div className="ml-[52px] mb-4">
+                  <div className="ml-0 sm:ml-[52px] mb-4">
                     <p className="text-white text-xs font-semibold mb-2 uppercase tracking-wide">Key Responsibilities:</p>
                     <ul className="space-y-1.5">
                       {exp.responsibilities.map((item, i) => (
@@ -188,7 +188,7 @@ const Experience = () => {
                   </div>
 
                   {/* Tags */}
-                  <div className="flex flex-wrap gap-1.5 ml-[52px]">
+                  <div className="flex flex-wrap gap-1.5 ml-0 sm:ml-[52px]">
                     {exp.tags.map((tag, tagIndex) => (
                       <span
                         key={tagIndex}

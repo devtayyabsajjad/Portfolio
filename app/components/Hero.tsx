@@ -33,7 +33,7 @@ const Hero = () => {
           {/* Left Content */}
           <div className="flex-shrink-0 text-center lg:text-left lg:max-w-[50%]">
             {/* Name */}
-            <h1 className="text-7xl sm:text-8xl lg:text-[8rem] xl:text-[9rem] font-bold leading-[0.92] mb-8 tracking-tight">
+            <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-[8rem] xl:text-[9rem] font-bold leading-[0.92] mb-8 tracking-tight">
               <span className="text-white block">Tayyab</span>
               <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent block">
                 Sajjad
@@ -42,15 +42,15 @@ const Hero = () => {
 
             {/* Roles */}
             <div className="flex flex-wrap justify-center lg:justify-start items-center gap-3 mb-7">
-              <span className="text-cyan-400 font-semibold text-[17px]">AI Engineer</span>
-              <span className="text-gray-600 text-xl">&bull;</span>
-              <span className="text-gray-500 text-[17px]">Hackathon Winner</span>
-              <span className="text-gray-600 text-xl">&bull;</span>
-              <span className="text-gray-500 text-[17px]">Tech Mentor</span>
+              <span className="text-cyan-400 font-semibold text-sm sm:text-[17px]">AI Engineer</span>
+              <span className="text-gray-600 text-lg sm:text-xl">&bull;</span>
+              <span className="text-gray-500 text-sm sm:text-[17px]">Hackathon Winner</span>
+              <span className="text-gray-600 text-lg sm:text-xl">&bull;</span>
+              <span className="text-gray-500 text-sm sm:text-[17px]">Tech Mentor</span>
             </div>
 
             {/* Description */}
-            <p className="text-gray-500 text-[17px] max-w-[480px] mx-auto lg:mx-0 mb-10 leading-[1.7]">
+            <p className="text-gray-500 text-sm sm:text-[17px] max-w-[480px] mx-auto lg:mx-0 mb-10 leading-[1.7]">
               Software Engineer @SAJCO | AI & ML Engineer | GenAI Specialist |
               Full Stack Developer | 4x Intl Hackathon Winner @lablab.ai |
               CS50x Harvard Puzzle Day Winner | Global Competitor | Topmate Top 1%
@@ -100,7 +100,7 @@ const Hero = () => {
             <div className="absolute -inset-16 bg-cyan-500/[0.07] rounded-full blur-[80px]" />
 
             {/* Image wrapper */}
-            <div className="relative w-[300px] h-[380px] sm:w-[340px] sm:h-[420px] lg:w-[380px] lg:h-[470px] xl:w-[400px] xl:h-[500px]">
+            <div className="relative w-[260px] h-[330px] sm:w-[300px] sm:h-[380px] md:w-[340px] md:h-[420px] lg:w-[380px] lg:h-[470px] xl:w-[400px] xl:h-[500px]">
               {/* Cyan gradient border glow */}
               <div className="absolute -inset-[1.5px] rounded-[1.4rem] bg-gradient-to-b from-cyan-400/40 via-cyan-500/20 to-cyan-600/5" />
 

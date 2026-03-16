@@ -129,11 +129,11 @@ const AchievementsCertifications = () => {
               <h3 className="text-lg font-bold text-cyan-400">Hackathons & Tech Events</h3>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-4">
+            <div className="grid md:grid-cols-2 gap-6">
               {/* FAST Daira */}
-              <div className="bg-[#111111] rounded-xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
-                <div className="grid grid-cols-3 gap-1 p-2">
-                  <div className="col-span-2 relative h-48 rounded-lg overflow-hidden">
+              <div className="bg-[#111111] rounded-2xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
+                <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5 p-3">
+                  <div className="col-span-1 sm:col-span-3 relative h-48 sm:h-64 rounded-xl overflow-hidden">
                     <Image
                       src="https://media.licdn.com/dms/image/v2/D4E22AQGkwYWQHHNNNQ/feedshare-shrink_2048_1536/B4EZaZaWYQHMAw-/0/1746330544070?e=1775088000&v=beta&t=efrYZvxrb1yL91Lukm6a6Pp-AfXQGuQ8BroeY354quU"
                       alt="FAST Daira"
@@ -142,8 +142,8 @@ const AchievementsCertifications = () => {
                       unoptimized
                     />
                   </div>
-                  <div className="flex flex-col gap-1">
-                    <div className="relative h-[calc(50%-2px)] rounded-lg overflow-hidden">
+                  <div className="col-span-1 sm:col-span-2 flex flex-col gap-1.5">
+                    <div className="relative flex-1 rounded-xl overflow-hidden">
                       <Image
                         src="https://media.licdn.com/dms/image/v2/D4E22AQGkKEOzwUnpfA/feedshare-shrink_1280/B4EZaZaWYMHkAk-/0/1746330543883?e=1775088000&v=beta&t=26pvEoh_Dt2RrUb8J2nhFNYnfOWuUR0YudY-HM2v1cg"
                         alt="FAST Daira"
@@ -152,7 +152,7 @@ const AchievementsCertifications = () => {
                         unoptimized
                       />
                     </div>
-                    <div className="relative h-[calc(50%-2px)] rounded-lg overflow-hidden">
+                    <div className="relative flex-1 rounded-xl overflow-hidden">
                       <Image
                         src="https://hassanmehmood1.com/unihack/fast/3.jpg"
                         alt="FAST Daira"
@@ -163,16 +163,16 @@ const AchievementsCertifications = () => {
                     </div>
                   </div>
                 </div>
-                <div className="px-4 py-3">
-                  <h4 className="font-bold text-white">FAST Daira</h4>
+                <div className="px-5 py-4">
+                  <h4 className="text-lg font-bold text-white">FAST Daira</h4>
                   <p className="text-gray-500 text-sm">FAST University</p>
                 </div>
               </div>
 
               {/* Oracle AI World Tour 2026 */}
-              <div className="bg-[#111111] rounded-xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
-                <div className="grid grid-cols-3 gap-1 p-2">
-                  <div className="col-span-2 relative h-48 rounded-lg overflow-hidden">
+              <div className="bg-[#111111] rounded-2xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
+                <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5 p-3">
+                  <div className="col-span-1 sm:col-span-3 relative h-48 sm:h-64 rounded-xl overflow-hidden">
                     <Image
                       src="https://media.licdn.com/dms/image/v2/D4E22AQGpBgFhjPYUfg/feedshare-shrink_1280/B4EZwDIGRWIMAc-/0/1769578980866?e=1775088000&v=beta&t=Xgp9yu2riedLX7SJrDcv6hJO2cl1X5OhYXNwUoo_j88"
                       alt="Oracle AI World Tour 2026"
@@ -181,8 +181,8 @@ const AchievementsCertifications = () => {
                       unoptimized
                     />
                   </div>
-                  <div className="flex flex-col gap-1">
-                    <div className="relative h-[calc(50%-2px)] rounded-lg overflow-hidden">
+                  <div className="col-span-1 sm:col-span-2 flex flex-col gap-1.5">
+                    <div className="relative flex-1 rounded-xl overflow-hidden">
                       <Image
                         src="https://media.licdn.com/dms/image/v2/D4E22AQHk8hlXfHkuiA/feedshare-shrink_1280/B4EZwDIGRLJgAc-/0/1769578980733?e=1775088000&v=beta&t=x0H7P0ga_VlZJb2QsVrOqVbRVrtEubMFMgbVRXufcZY"
                         alt="Oracle AI World Tour 2026"
@@ -191,7 +191,7 @@ const AchievementsCertifications = () => {
                         unoptimized
                       />
                     </div>
-                    <div className="relative h-[calc(50%-2px)] rounded-lg overflow-hidden">
+                    <div className="relative flex-1 rounded-xl overflow-hidden">
                       <Image
                         src="https://media.licdn.com/dms/image/v2/D4E22AQH0DzfsYo5Xyg/feedshare-shrink_1280/B4EZwDIGRuHoAc-/0/1769578980764?e=1775088000&v=beta&t=OaxzaHh7bLkW6cwAhItMtslBBUFZCOSeg8kVeHJnbLc"
                         alt="Oracle AI World Tour 2026"
@@ -202,16 +202,16 @@ const AchievementsCertifications = () => {
                     </div>
                   </div>
                 </div>
-                <div className="px-4 py-3">
-                  <h4 className="font-bold text-white">Oracle AI World Tour 2026</h4>
+                <div className="px-5 py-4">
+                  <h4 className="text-lg font-bold text-white">Oracle AI World Tour 2026</h4>
                   <p className="text-gray-500 text-sm">Oracle</p>
                 </div>
               </div>
 
               {/* 8th Tuwaiq Program */}
-              <div className="bg-[#111111] rounded-xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
-                <div className="grid grid-cols-3 gap-1 p-2">
-                  <div className="col-span-2 relative h-48 rounded-lg overflow-hidden">
+              <div className="bg-[#111111] rounded-2xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
+                <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5 p-3">
+                  <div className="col-span-1 sm:col-span-3 relative h-48 sm:h-64 rounded-xl overflow-hidden">
                     <Image
                       src="https://media.licdn.com/dms/image/v2/D4E22AQGOh2qcaI2Cfg/feedshare-shrink_1280/B4EZwtC_0KG0Ac-/0/1770282286614?e=1775088000&v=beta&t=cGz6lJ4K8YNc_w4lCq86Q2CsRmmw2blMWq0aTdIqj4c"
                       alt="8th Tuwaiq Program"
@@ -220,8 +220,8 @@ const AchievementsCertifications = () => {
                       unoptimized
                     />
                   </div>
-                  <div className="flex flex-col gap-1">
-                    <div className="relative h-[calc(50%-2px)] rounded-lg overflow-hidden">
+                  <div className="col-span-1 sm:col-span-2 flex flex-col gap-1.5">
+                    <div className="relative flex-1 rounded-xl overflow-hidden">
                       <Image
                         src="https://media.licdn.com/dms/image/v2/D4E22AQFvnm_9FL-BuA/feedshare-shrink_1280/B4EZwtC_5sIMAc-/0/1770282287027?e=1775088000&v=beta&t=WfxzBeOZ-h_gc9bkbTSuY0eK3jm41hXPHrWdUhKNp2E"
                         alt="8th Tuwaiq Program"
@@ -230,7 +230,7 @@ const AchievementsCertifications = () => {
                         unoptimized
                       />
                     </div>
-                    <div className="relative h-[calc(50%-2px)] rounded-lg overflow-hidden">
+                    <div className="relative flex-1 rounded-xl overflow-hidden">
                       <Image
                         src="https://media.licdn.com/dms/image/v2/D4E22AQHVNLnXFEfkZg/feedshare-shrink_2048_1536/B4EZwtC_4GH8Ak-/0/1770282286963?e=1775088000&v=beta&t=Y_o4YDvxZW3dUBVmqgpj6GJTkre0_VR7YMvqGhMOBBw"
                         alt="8th Tuwaiq Program"
@@ -241,8 +241,8 @@ const AchievementsCertifications = () => {
                     </div>
                   </div>
                 </div>
-                <div className="px-4 py-3">
-                  <h4 className="font-bold text-white">8th Tuwaiq Program</h4>
+                <div className="px-5 py-4">
+                  <h4 className="text-lg font-bold text-white">8th Tuwaiq Program</h4>
                   <p className="text-gray-500 text-sm">Tuwaiq Academy</p>
                 </div>
               </div>
