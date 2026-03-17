@@ -23,20 +23,23 @@ const Contact = () => {
     setStatus("sending")
 
     try {
-      // Send notification email to you
-      await emailjs.sendForm(
-        "service_62yrs7b",
-        "template_7gcmkec",
-        formRef.current!,
-        "1V3a_KlRwfXpYd0HG"
-      )
-      // Send auto-reply to the user
-      await emailjs.sendForm(
-        "service_62yrs7b",
-        "template_q5uci45",
-        formRef.current!,
-        "1V3a_KlRwfXpYd0HG"
-      )
+      // Send both emails in parallel
+      await Promise.all([
+        // Notification email to you
+        emailjs.sendForm(
+          "service_62yrs7b",
+          "template_7gcmkec",
+          formRef.current!,
+          "1V3a_KlRwfXpYd0HG"
+        ),
+        // Auto-reply to the user
+        emailjs.sendForm(
+          "service_62yrs7b",
+          "template_q5uci45",
+          formRef.current!,
+          "1V3a_KlRwfXpYd0HG"
+        ),
+      ])
       setStatus("success")
       setFormData({ from_name: "", from_email: "", subject: "", message: "" })
       setTimeout(() => setStatus("idle"), 5000)
