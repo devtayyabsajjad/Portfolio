@@ -33,7 +33,7 @@ const HackathonWinners = () => {
       name: "Wordsprint Hackathon 5.0",
       platform: "Pak Angels",
       description: "Competitive hackathon showcasing AI innovation",
-      link: "https://www.linkedin.com/in/devtayyabsajjad/overlay/1733253853148/single-media-viewer/?profileId=ACoAAEF68VIBwMWtkuE9qkrvbg772BGffwDeFC0",
+      link: "https://github.com/devtayyabsajjad/WP-Maintenance-Pro",
       image: "https://media.licdn.com/dms/image/v2/D4E2DAQE832XLGdwNew/profile-treasury-image-shrink_800_800/profile-treasury-image-shrink_800_800/0/1733253760741?e=1774263600&v=beta&t=mJ2XjZfJdAO7slRzR9WrLjKxyrEqSNGkgXR2h9W82ys",
       badge: "2nd Place - Pak Angels",
     },
