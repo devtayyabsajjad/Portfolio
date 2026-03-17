@@ -9,7 +9,7 @@ const Contact = () => {
   const [formData, setFormData] = useState({
     from_name: "",
     from_email: "",
-    subject: "Project Inquiry",
+    subject: "",
     message: "",
   })
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle")
@@ -30,9 +30,10 @@ const Contact = () => {
         "1V3a_KlRwfXpYd0HG"
       )
       setStatus("success")
-      setFormData({ from_name: "", from_email: "", subject: "Project Inquiry", message: "" })
+      setFormData({ from_name: "", from_email: "", subject: "", message: "" })
       setTimeout(() => setStatus("idle"), 5000)
-    } catch {
+    } catch (error) {
+      console.error("EmailJS Error:", error)
       setStatus("error")
       setTimeout(() => setStatus("idle"), 5000)
     }
