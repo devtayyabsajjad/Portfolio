@@ -1,24 +1,41 @@
 "use client"
 
-import { useState } from "react"
-import { Mail, MapPin, Github, Linkedin, Send, Briefcase } from "lucide-react"
+import { useState, useRef } from "react"
+import { Mail, MapPin, Github, Linkedin, Send, CheckCircle, AlertCircle, Loader2 } from "lucide-react"
+import emailjs from "@emailjs/browser"
 
 const Contact = () => {
+  const formRef = useRef<HTMLFormElement>(null)
   const [formData, setFormData] = useState({
-    name: "",
-    email: "",
+    from_name: "",
+    from_email: "",
     subject: "Project Inquiry",
     message: "",
   })
+  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle")
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value })
   }
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    const mailtoLink = `mailto:devtayyabsajjad@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`)}`
-    window.location.href = mailtoLink
+    setStatus("sending")
+
+    try {
+      await emailjs.sendForm(
+        "service_62yrs7b",
+        "template_q5uci45",
+        formRef.current!,
+        "1V3a_KlRwfXpYd0HG"
+      )
+      setStatus("success")
+      setFormData({ from_name: "", from_email: "", subject: "Project Inquiry", message: "" })
+      setTimeout(() => setStatus("idle"), 5000)
+    } catch {
+      setStatus("error")
+      setTimeout(() => setStatus("idle"), 5000)
+    }
   }
 
   return (
@@ -40,15 +57,16 @@ const Contact = () => {
           <div className="md:col-span-3 bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60 scroll-fade-left">
             <h3 className="text-lg font-bold text-white mb-6">Send a Message</h3>
 
-            <form onSubmit={handleSubmit} className="space-y-4">
+            <form ref={formRef} onSubmit={handleSubmit} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="text-sm text-cyan-400 font-medium mb-1.5 block">Name</label>
                   <input
                     type="text"
-                    name="name"
+                    name="from_name"
+                    required
                     placeholder="Your name"
-                    value={formData.name}
+                    value={formData.from_name}
                     onChange={handleChange}
                     className="w-full bg-[#1a1a1a] border border-gray-800/60 rounded-lg px-4 py-3 text-sm text-gray-300 placeholder-gray-600 focus:outline-none focus:border-cyan-500/30 transition-colors"
                   />
@@ -57,9 +75,10 @@ const Contact = () => {
                   <label className="text-sm text-cyan-400 font-medium mb-1.5 block">Email</label>
                   <input
                     type="email"
-                    name="email"
+                    name="from_email"
+                    required
                     placeholder="your.email@example.com"
-                    value={formData.email}
+                    value={formData.from_email}
                     onChange={handleChange}
                     className="w-full bg-[#1a1a1a] border border-gray-800/60 rounded-lg px-4 py-3 text-sm text-gray-300 placeholder-gray-600 focus:outline-none focus:border-cyan-500/30 transition-colors"
                   />
@@ -71,6 +90,7 @@ const Contact = () => {
                 <input
                   type="text"
                   name="subject"
+                  required
                   placeholder="Project Inquiry"
                   value={formData.subject}
                   onChange={handleChange}
@@ -82,6 +102,7 @@ const Contact = () => {
                 <label className="text-sm text-cyan-400 font-medium mb-1.5 block">Message</label>
                 <textarea
                   name="message"
+                  required
                   placeholder="Tell me about your project..."
                   rows={4}
                   value={formData.message}
@@ -90,12 +111,36 @@ const Contact = () => {
                 />
               </div>
 
+              {status === "success" && (
+                <div className="flex items-center gap-2 text-emerald-400 text-sm bg-emerald-500/10 border border-emerald-500/20 rounded-lg px-4 py-3">
+                  <CheckCircle className="w-4 h-4" />
+                  Message sent successfully! I&apos;ll get back to you soon.
+                </div>
+              )}
+
+              {status === "error" && (
+                <div className="flex items-center gap-2 text-red-400 text-sm bg-red-500/10 border border-red-500/20 rounded-lg px-4 py-3">
+                  <AlertCircle className="w-4 h-4" />
+                  Failed to send message. Please try again or email me directly.
+                </div>
+              )}
+
               <button
                 type="submit"
-                className="w-full inline-flex items-center justify-center gap-2 py-3 bg-gradient-to-r from-gray-700 to-gray-600 text-white font-medium rounded-lg hover:from-gray-600 hover:to-gray-500 transition-all duration-300 text-sm"
+                disabled={status === "sending"}
+                className="w-full inline-flex items-center justify-center gap-2 py-3 bg-gradient-to-r from-gray-700 to-gray-600 text-white font-medium rounded-lg hover:from-gray-600 hover:to-gray-500 transition-all duration-300 text-sm disabled:opacity-50 disabled:cursor-not-allowed"
               >
-                <Send className="w-4 h-4" />
-                Send Message
+                {status === "sending" ? (
+                  <>
+                    <Loader2 className="w-4 h-4 animate-spin" />
+                    Sending...
+                  </>
+                ) : (
+                  <>
+                    <Send className="w-4 h-4" />
+                    Send Message
+                  </>
+                )}
               </button>
             </form>
           </div>
@@ -131,7 +176,7 @@ const Contact = () => {
             {/* Follow Me */}
             <div className="bg-[#111111] rounded-2xl p-6 border border-gray-800/60">
               <h4 className="text-cyan-400 font-semibold mb-4">Follow Me</h4>
-              <div className="flex gap-3">
+              <div className="flex gap-3 flex-wrap">
                 <a
                   href="https://github.com/devtayyabsajjad"
                   target="_blank"
@@ -147,6 +192,26 @@ const Contact = () => {
                   className="w-10 h-10 rounded-lg bg-[#1a1a1a] border border-gray-800/60 flex items-center justify-center text-gray-400 hover:text-white hover:border-gray-700 transition-all"
                 >
                   <Linkedin className="w-4 h-4" />
+                </a>
+                <a
+                  href="https://www.kaggle.com/devtayyabsajjad"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-10 h-10 rounded-lg bg-[#1a1a1a] border border-gray-800/60 flex items-center justify-center text-gray-400 hover:text-white hover:border-gray-700 transition-all"
+                >
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.281.18.046.149.034.233-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.075.378" />
+                  </svg>
+                </a>
+                <a
+                  href="https://medium.com/@devtayyabsajjad"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-10 h-10 rounded-lg bg-[#1a1a1a] border border-gray-800/60 flex items-center justify-center text-gray-400 hover:text-white hover:border-gray-700 transition-all"
+                >
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z" />
+                  </svg>
                 </a>
               </div>
             </div>
