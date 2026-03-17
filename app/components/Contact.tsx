@@ -23,6 +23,14 @@ const Contact = () => {
     setStatus("sending")
 
     try {
+      // Send notification email to you
+      await emailjs.sendForm(
+        "service_62yrs7b",
+        "template_7gcmkec",
+        formRef.current!,
+        "1V3a_KlRwfXpYd0HG"
+      )
+      // Send auto-reply to the user
       await emailjs.sendForm(
         "service_62yrs7b",
         "template_q5uci45",
