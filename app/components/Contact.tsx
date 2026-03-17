@@ -24,21 +24,14 @@ const Contact = () => {
 
     try {
       // Send both emails in parallel
+      const serviceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!
+      const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!
+      const notifyTemplate = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_NOTIFY!
+      const replyTemplate = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_REPLY!
+
       await Promise.all([
-        // Notification email to you
-        emailjs.sendForm(
-          "service_62yrs7b",
-          "template_7gcmkec",
-          formRef.current!,
-          "1V3a_KlRwfXpYd0HG"
-        ),
-        // Auto-reply to the user
-        emailjs.sendForm(
-          "service_62yrs7b",
-          "template_q5uci45",
-          formRef.current!,
-          "1V3a_KlRwfXpYd0HG"
-        ),
+        emailjs.sendForm(serviceId, notifyTemplate, formRef.current!, publicKey),
+        emailjs.sendForm(serviceId, replyTemplate, formRef.current!, publicKey),
       ])
       setStatus("success")
       setFormData({ from_name: "", from_email: "", subject: "", message: "" })
