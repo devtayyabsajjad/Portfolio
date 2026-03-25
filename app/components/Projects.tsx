@@ -64,7 +64,7 @@ const Projects = () => {
       technologies: ["Python", "AI", "Streamlit", "NLP"],
       github: "https://github.com/devtayyabsajjad/Sehat-Connect",
       demo: "https://devpost.com/software/virtual-doctor-m6ajw0",
-      image: "https://cdn.gamma.app/qu9c87m51t2e65q/generated-images/FOFllNSFjIOmEOuKI5Tzj.jpg",
+      image: "https://cdn.leonardo.ai/users/b4c44e11-8cc9-4c47-b084-cded305deb9e/generations/1f128199-9a7a-63f0-adab-2d05909469bb/lucid-origin_A_friendly_cartoon-style_humanoid_robot_doctor_with_glowing_cyan_eyes_and_a_warm-0.jpg",
       category: "AI/ML",
       featured: false,
     },
