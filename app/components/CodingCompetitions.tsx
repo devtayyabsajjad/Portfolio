@@ -12,7 +12,7 @@ const CodingCompetitions = () => {
       description: "Team Lead - Won 1st place in Harvard's annual puzzle competition solving 9/9 puzzles",
       badge: "1st Place",
       badgeColor: "bg-amber-500/20 text-amber-400 border-amber-500/20",
-      image: "https://media.licdn.com/dms/image/v2/D4E2DAQHeoAt9a52O_A/profile-treasury-image-shrink_800_800/B4EZgNN2iaHIAY-/0/1752568393582?e=1774263600&v=beta&t=r2JIJWEtwoD9yO8e_f-2QxzWLSj9ZFPQMo8knl07KKU",
+      image: "https://drive.google.com/thumbnail?id=1JZ-1MaT2mAavFqZhGBqTGUUiRft9Emzm&sz=w800",
     },
     {
       name: "CALICO Coding Competition",

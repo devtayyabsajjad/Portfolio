@@ -13,17 +13,17 @@ const AchievementsCertifications = () => {
     {
       name: "Wordsprint Hackathon 5.0",
       org: "Pak Angels",
-      image: "https://media.licdn.com/dms/image/v2/D4E2DAQHWO06NMDpPAg/profile-treasury-image-shrink_800_800/profile-treasury-image-shrink_800_800/0/1732366236470?e=1774267200&v=beta&t=9tCs-1jxSF7IzRfvh2c3MU1CD8Do65gP4p4RuienYis",
+      image: "https://drive.google.com/thumbnail?id=1YMuWwx3vDIMfsBby97tgo3aepAl6exJP&sz=w800",
     },
     {
-      name: "United Hacks V4",
-      org: "Devpost",
-      image: "https://media.licdn.com/dms/image/v2/D4E2DAQF1N5YvHttiIg/profile-treasury-image-shrink_800_800/profile-treasury-image-shrink_800_800/0/1737988916504?e=1774267200&v=beta&t=k3_fOdSawKNY05moDCB0NdeRmrPm4eSzsRG4-wVxV9I",
+      name: "Google Developer Hackathon",
+      org: "Google",
+      image: "https://drive.google.com/thumbnail?id=1WVJ-iEkLySwP3i3-hDE-bmdDSc9sb8KR&sz=w800",
     },
     {
       name: "CS50x Puzzle Day 2025",
       org: "Harvard",
-      image: "https://media.licdn.com/dms/image/v2/D4E2DAQHeoAt9a52O_A/profile-treasury-image-shrink_800_800/B4EZgNN2iaHIAY-/0/1752568393582?e=1774267200&v=beta&t=irTHYnnnQgtWdnBJwEcuTdKxlCk4j_1XA4hgpq6fM1Y",
+      image: "https://drive.google.com/thumbnail?id=1JZ-1MaT2mAavFqZhGBqTGUUiRft9Emzm&sz=w800",
     },
   ]
 

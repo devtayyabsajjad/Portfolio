@@ -34,7 +34,7 @@ const HackathonWinners = () => {
       platform: "Pak Angels",
       description: "Competitive hackathon showcasing AI innovation",
       link: "https://github.com/devtayyabsajjad/WP-Maintenance-Pro",
-      image: "https://media.licdn.com/dms/image/v2/D4E2DAQE832XLGdwNew/profile-treasury-image-shrink_800_800/profile-treasury-image-shrink_800_800/0/1733253760741?e=1774263600&v=beta&t=mJ2XjZfJdAO7slRzR9WrLjKxyrEqSNGkgXR2h9W82ys",
+      image: "https://cdn.leonardo.ai/users/b4c44e11-8cc9-4c47-b084-cded305deb9e/generations/1f128134-a23d-6cf0-a3d2-37512d35e5c8/lucid-origin_A_futuristic_high-tech_digital_scene_showing_developers_building_a_modern_websit-0.jpg",
       badge: "2nd Place - Pak Angels",
     },
   ]
