@@ -107,7 +107,7 @@ const Hero = () => {
               {/* Image */}
               <div className="relative w-full h-full rounded-[1.3rem] overflow-hidden bg-[#111]">
                 <Image
-                  src="https://media.licdn.com/dms/image/v2/D5603AQEFoBGgNLcXoQ/profile-displayphoto-scale_400_400/B56ZkVTF2wG0Ak-/0/1756998951057?e=1775088000&v=beta&t=qD4y5hF_7DaogmiHmTPX1cGMJm-jumDMrbDO9pcOyeE"
+                  src="/hero-profile.jpg"
                   alt="Tayyab Sajjad"
                   fill
                   className="object-cover object-top"
