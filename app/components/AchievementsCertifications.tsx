@@ -135,7 +135,7 @@ const AchievementsCertifications = () => {
                 <div className="flex flex-col gap-1.5 p-3">
                   <div className="relative w-full h-64 sm:h-80 md:h-96 rounded-xl overflow-hidden">
                     <Image
-                      src="https://media.licdn.com/dms/image/v2/D4E22AQGkwYWQHHNNNQ/feedshare-shrink_2048_1536/B4EZaZaWYQHMAw-/0/1746330544070?e=1775088000&v=beta&t=efrYZvxrb1yL91Lukm6a6Pp-AfXQGuQ8BroeY354quU"
+                      src="/fast_daira/1746330544029.jpg"
                       alt="FAST Daira"
                       fill
                       className="object-cover transition-transform duration-700 hover:scale-105"
@@ -145,7 +145,7 @@ const AchievementsCertifications = () => {
                   <div className="grid grid-cols-2 gap-1.5">
                     <div className="relative h-40 sm:h-48 rounded-xl overflow-hidden">
                       <Image
-                        src="https://media.licdn.com/dms/image/v2/D4E22AQGkKEOzwUnpfA/feedshare-shrink_1280/B4EZaZaWYMHkAk-/0/1746330543883?e=1775088000&v=beta&t=26pvEoh_Dt2RrUb8J2nhFNYnfOWuUR0YudY-HM2v1cg"
+                        src="/fast_daira/1746330543869.jpg"
                         alt="FAST Daira"
                         fill
                         className="object-cover transition-transform duration-700 hover:scale-105"
@@ -176,7 +176,7 @@ const AchievementsCertifications = () => {
                   <div className="flex flex-col gap-1.5 p-3">
                     <div className="relative w-full h-56 sm:h-64 rounded-xl overflow-hidden">
                       <Image
-                        src="https://media.licdn.com/dms/image/v2/D4E22AQGpBgFhjPYUfg/feedshare-shrink_1280/B4EZwDIGRWIMAc-/0/1769578980866?e=1775088000&v=beta&t=Xgp9yu2riedLX7SJrDcv6hJO2cl1X5OhYXNwUoo_j88"
+                        src="/oracle AI tour/1769578980865.jpg"
                         alt="Oracle AI World Tour 2026"
                         fill
                         className="object-cover transition-transform duration-700 hover:scale-105"
@@ -186,7 +186,7 @@ const AchievementsCertifications = () => {
                     <div className="grid grid-cols-2 gap-1.5">
                       <div className="relative h-32 sm:h-40 rounded-xl overflow-hidden">
                         <Image
-                          src="https://media.licdn.com/dms/image/v2/D4E22AQHk8hlXfHkuiA/feedshare-shrink_1280/B4EZwDIGRLJgAc-/0/1769578980733?e=1775088000&v=beta&t=x0H7P0ga_VlZJb2QsVrOqVbRVrtEubMFMgbVRXufcZY"
+                          src="/oracle AI tour/1769578980732.jpg"
                           alt="Oracle AI World Tour 2026"
                           fill
                           className="object-cover transition-transform duration-700 hover:scale-105"
@@ -195,7 +195,7 @@ const AchievementsCertifications = () => {
                       </div>
                       <div className="relative h-32 sm:h-40 rounded-xl overflow-hidden">
                         <Image
-                          src="https://media.licdn.com/dms/image/v2/D4E22AQH0DzfsYo5Xyg/feedshare-shrink_1280/B4EZwDIGRuHoAc-/0/1769578980764?e=1775088000&v=beta&t=OaxzaHh7bLkW6cwAhItMtslBBUFZCOSeg8kVeHJnbLc"
+                          src="/oracle AI tour/IMG_0002_14470808_121924_3600.jpg"
                           alt="Oracle AI World Tour 2026"
                           fill
                           className="object-cover transition-transform duration-700 hover:scale-105"
@@ -215,7 +215,7 @@ const AchievementsCertifications = () => {
                   <div className="flex flex-col gap-1.5 p-3">
                     <div className="relative w-full h-56 sm:h-64 rounded-xl overflow-hidden">
                       <Image
-                        src="https://media.licdn.com/dms/image/v2/D4E22AQGOh2qcaI2Cfg/feedshare-shrink_1280/B4EZwtC_0KG0Ac-/0/1770282286614?e=1775088000&v=beta&t=cGz6lJ4K8YNc_w4lCq86Q2CsRmmw2blMWq0aTdIqj4c"
+                        src="/Tuwaiq/1770282286614.jpg"
                         alt="8th Tuwaiq Program"
                         fill
                         className="object-cover transition-transform duration-700 hover:scale-105"
@@ -225,7 +225,7 @@ const AchievementsCertifications = () => {
                     <div className="grid grid-cols-2 gap-1.5">
                       <div className="relative h-32 sm:h-40 rounded-xl overflow-hidden">
                         <Image
-                          src="https://media.licdn.com/dms/image/v2/D4E22AQFvnm_9FL-BuA/feedshare-shrink_1280/B4EZwtC_5sIMAc-/0/1770282287027?e=1775088000&v=beta&t=WfxzBeOZ-h_gc9bkbTSuY0eK3jm41hXPHrWdUhKNp2E"
+                          src="/Tuwaiq/1770282287027.jpg"
                           alt="8th Tuwaiq Program"
                           fill
                           className="object-cover transition-transform duration-700 hover:scale-105"
@@ -234,7 +234,7 @@ const AchievementsCertifications = () => {
                       </div>
                       <div className="relative h-32 sm:h-40 rounded-xl overflow-hidden">
                         <Image
-                          src="https://media.licdn.com/dms/image/v2/D4E22AQHVNLnXFEfkZg/feedshare-shrink_2048_1536/B4EZwtC_4GH8Ak-/0/1770282286963?e=1775088000&v=beta&t=Y_o4YDvxZW3dUBVmqgpj6GJTkre0_VR7YMvqGhMOBBw"
+                          src="/Tuwaiq/1770282286963.jpg"
                           alt="8th Tuwaiq Program"
                           fill
                           className="object-cover transition-transform duration-700 hover:scale-105"
