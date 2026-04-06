@@ -135,7 +135,7 @@ const AchievementsCertifications = () => {
                 <div className="flex flex-col gap-1.5 p-3">
                   <div className="relative w-full h-64 sm:h-80 md:h-96 rounded-xl overflow-hidden">
                     <Image
-                      src="/fast_daira/1746330543869.jpg"
+                      src="/fast_daira/1746330544016.jpg"
                       alt="FAST Daira"
                       fill
                       className="object-cover transition-transform duration-700 hover:scale-105"
@@ -154,7 +154,7 @@ const AchievementsCertifications = () => {
                     </div>
                     <div className="relative h-40 sm:h-48 rounded-xl overflow-hidden">
                       <Image
-                        src="/images/event-fast-daira-3.jpg"
+                        src="/fast_daira/1746330543869.jpg"
                         alt="FAST Daira"
                         fill
                         className="object-cover transition-transform duration-700 hover:scale-105"
@@ -176,7 +176,7 @@ const AchievementsCertifications = () => {
                   <div className="flex flex-col gap-1.5 p-3">
                     <div className="relative w-full h-56 sm:h-64 rounded-xl overflow-hidden">
                       <Image
-                        src="/img2.png"
+                        src="/oracle AI tour/1769578980732.jpg"
                         alt="Oracle AI World Tour 2026"
                         fill
                         className="object-cover transition-transform duration-700 hover:scale-105"
@@ -186,7 +186,7 @@ const AchievementsCertifications = () => {
                     <div className="grid grid-cols-2 gap-1.5">
                       <div className="relative h-32 sm:h-40 rounded-xl overflow-hidden">
                         <Image
-                          src="/oracle AI tour/1769578980865.jpg"
+                          src="/img2.png"
                           alt="Oracle AI World Tour 2026"
                           fill
                           className="object-cover transition-transform duration-700 hover:scale-105"
@@ -195,7 +195,7 @@ const AchievementsCertifications = () => {
                       </div>
                       <div className="relative h-32 sm:h-40 rounded-xl overflow-hidden">
                         <Image
-                          src="/oracle AI tour/1769578980732.jpg"
+                          src="/oracle AI tour/1769578980865.jpg"
                           alt="Oracle AI World Tour 2026"
                           fill
                           className="object-cover transition-transform duration-700 hover:scale-105"
@@ -215,7 +215,7 @@ const AchievementsCertifications = () => {
                   <div className="flex flex-col gap-1.5 p-3">
                     <div className="relative w-full h-56 sm:h-64 rounded-xl overflow-hidden">
                       <Image
-                        src="/Tuwaiq/1770282286614.jpg"
+                        src="/Tuwaiq/1770282287027.jpg"
                         alt="8th Tuwaiq Program"
                         fill
                         className="object-cover transition-transform duration-700 hover:scale-105"
@@ -225,7 +225,7 @@ const AchievementsCertifications = () => {
                     <div className="grid grid-cols-2 gap-1.5">
                       <div className="relative h-32 sm:h-40 rounded-xl overflow-hidden">
                         <Image
-                          src="/Tuwaiq/1770282287027.jpg"
+                          src="/Tuwaiq/1770282286614.jpg"
                           alt="8th Tuwaiq Program"
                           fill
                           className="object-cover transition-transform duration-700 hover:scale-105"
