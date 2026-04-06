@@ -10,7 +10,7 @@ const HackathonWinners = () => {
       platform: "Lablab.ai",
       description: "AI-powered Mars exploration portal with NASA data",
       link: "https://github.com/devtayyabsajjad/Human-To-Mars",
-      image: "https://cdn.leonardo.ai/users/b4c44e11-8cc9-4c47-b084-cded305deb9e/generations/4c1a6173-6357-4d41-8ae2-ff50c3fdbdb4/AlbedoBase_XL_A_highresolution_photorealistic_landscape_of_the_0.jpg",
+      image: "/images/project-human-to-mars.jpg",
       badge: "Lablab.ai",
     },
     {
@@ -18,7 +18,7 @@ const HackathonWinners = () => {
       platform: "Lablab.ai",
       description: "Women's health platform with AI-powered support",
       link: "https://lablab.ai/ai-hackathons/replit-and-cursor-hackathon/b-taji-force/period-care?_gl=1*16d7mwr*_up*MQ..*_ga*MzI4NTc5MDQuMTc3MzY1NTE5NQ..*_ga_0DKXC1L0Y7*czE3NzM2NTUxOTQkbzEkZzAkdDE3NzM2NTUxOTQkajYwJGwwJGg2OTg3NDI3NDA.",
-      image: "https://cdn.leonardo.ai/users/7e9e2c74-137e-4d06-ad43-401a2a0c7509/generations/84aad215-37ab-4251-8721-0ca67fee7efe/AlbedoBase_XL_Period_Care_Empowering_Womens_Health_Delicately_2.jpg",
+      image: "/images/project-period-care.jpg",
       badge: "Lablab.ai",
     },
     {
@@ -26,7 +26,7 @@ const HackathonWinners = () => {
       platform: "Pak Angels",
       description: "AI virtual health assistant for patient monitoring",
       link: "https://github.com/devtayyabsajjad/dr_well",
-      image: "https://cdn.leonardo.ai/users/7e9e2c74-137e-4d06-ad43-401a2a0c7509/generations/81b8f0e2-a218-4d2b-8b25-a5a9caab3a6a/AlbedoBase_XL_DrWell_an_innovative_AIpowered_health_dashboard_0.jpg",
+      image: "/images/project-drwell.jpg",
       badge: "Pak Angels",
     },
     {
@@ -34,7 +34,7 @@ const HackathonWinners = () => {
       platform: "Pak Angels",
       description: "Competitive hackathon showcasing AI innovation",
       link: "https://github.com/devtayyabsajjad/WP-Maintenance-Pro",
-      image: "https://cdn.leonardo.ai/users/b4c44e11-8cc9-4c47-b084-cded305deb9e/generations/1f128134-a23d-6cf0-a3d2-37512d35e5c8/lucid-origin_A_futuristic_high-tech_digital_scene_showing_developers_building_a_modern_websit-0.jpg",
+      image: "/images/hackathon-wordsprint.jpg",
       badge: "Pak Angels",
     },
   ]

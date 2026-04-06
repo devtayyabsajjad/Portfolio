@@ -8,22 +8,22 @@ const AchievementsCertifications = () => {
     {
       name: "Google Code Jam 2023",
       org: "Google",
-      image: "https://drive.google.com/thumbnail?id=1FJRqELpn9Ts2X-UFkggMOtuSeuxBQWuA&sz=w800",
+      image: "/images/cert-google-code-jam.jpg",
     },
     {
       name: "Wordsprint Hackathon 5.0",
       org: "Pak Angels",
-      image: "https://drive.google.com/thumbnail?id=1YMuWwx3vDIMfsBby97tgo3aepAl6exJP&sz=w800",
+      image: "/images/cert-wordsprint.png",
     },
     {
       name: "Google Developer Hackathon",
       org: "Google",
-      image: "https://drive.google.com/thumbnail?id=1WVJ-iEkLySwP3i3-hDE-bmdDSc9sb8KR&sz=w800",
+      image: "/images/cert-google-dev.jpg",
     },
     {
       name: "CS50x Puzzle Day 2025",
       org: "Harvard",
-      image: "https://drive.google.com/thumbnail?id=1JZ-1MaT2mAavFqZhGBqTGUUiRft9Emzm&sz=w800",
+      image: "/images/cert-cs50x.png",
     },
   ]
 
@@ -32,31 +32,31 @@ const AchievementsCertifications = () => {
       name: "Lablab.ai",
       subtitle: "Hackathons",
       count: "5+",
-      image: "https://media.licdn.com/dms/image/v2/D4D0BAQFADxlWWIYQkA/company-logo_200_200/B4DZq19tCZJMAM-/0/1763989443119/lablab_ai_logo?e=2147483647&v=beta&t=EyyFxYf2vikvTXOqLGp7ZBGD0mF6aNavUDTRusRL9eQ",
+      image: "/images/logo-lablab.jpg",
     },
     {
       name: "Devpost",
       subtitle: "Hackathons",
       count: "3+",
-      image: "https://d2dmyh35ffsxbl.cloudfront.net/assets/reimagine2/devpost-logo-25d0005ec83e3b9ef6fce93235bb6d642d7c828f31758ebdb5b7ee87de7d45c3.svg",
+      image: "/images/logo-devpost.svg",
     },
     {
       name: "GenerativeAI",
       subtitle: "Hackathons",
       count: "2+",
-      image: "https://static.vecteezy.com/system/resources/previews/055/687/055/non_2x/rectangle-gemini-google-icon-symbol-logo-free-png.png",
+      image: "/images/logo-gemini.png",
     },
     {
       name: "Pak Angels",
       subtitle: "Hackathons",
       count: "2",
-      image: "https://media.licdn.com/dms/image/v2/C4D0BAQFWjW-l1BBrsg/company-logo_400_400/company-logo_400_400/0/1679828393668?e=2147483647&v=beta&t=40daSlbFkF3OAyvFTiYkLqm5r7eByiu11ZS9xKCmSTs",
+      image: "/images/logo-pakangels.jpg",
     },
     {
       name: "iCode Guru",
       subtitle: "Hackathons",
       count: "2",
-      image: "https://icode.guru/wp-content/uploads/2024/05/image-1.png",
+      image: "/images/logo-icode.png",
     },
   ]
 
@@ -154,7 +154,7 @@ const AchievementsCertifications = () => {
                     </div>
                     <div className="relative h-40 sm:h-48 rounded-xl overflow-hidden">
                       <Image
-                        src="https://hassanmehmood1.com/unihack/fast/3.jpg"
+                        src="/images/event-fast-daira-3.jpg"
                         alt="FAST Daira"
                         fill
                         className="object-cover transition-transform duration-700 hover:scale-105"
