@@ -23,7 +23,7 @@ const AchievementsCertifications = () => {
     {
       name: "CS50x Puzzle Day 2025",
       org: "Harvard",
-      image: "/images/cert-cs50x.png",
+      image: "/images/CS50x Puzzle Day 2025.png",
     },
   ]
 
