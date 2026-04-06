@@ -9,7 +9,7 @@ const Projects = () => {
       name: "Human to Mars",
       description: "AI-powered portal showcasing Mars exploration with real-time NASA data and interactive learning tools.",
       technologies: ["Groq LLaMA", "NASA APIs", "Streamlit", "Python"],
-      github: "https://github.com/devtayyabsajjad/Humans-to-Mars",
+      github: "https://github.com/devtayyabsajjad/Human-To-Mars",
       demo: "https://lablab.ai/ai-hackathons/aistronauts-space-agents-on-a-mission/default/humans-to-mars",
       image: "/images/project-human-to-mars.jpg",
       badge: "2nd Place - Lablab.ai",
