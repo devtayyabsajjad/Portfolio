@@ -21,7 +21,7 @@ const CodingCompetitions = () => {
       description: "Competed in UC Berkeley's prestigious coding competition, ranked 133rd globally",
       badge: "Bronze Medal",
       badgeColor: "bg-amber-600/20 text-amber-500 border-amber-600/20",
-      image: "https://media.licdn.com/dms/image/v2/D4E22AQGfprJcgJ538g/feedshare-shrink_800/feedshare-shrink_800/0/1733075642327?e=1775088000&v=beta&t=L9ZqWkjurUrfTAkHmoik-mfmYovkMI18wbbpN2JQ8IQ",
+      image: "/coding_competitions/calico_fall_24_bronze_certificate_Tayyab Sajjad.png",
     },
     {
       name: "MIT Coding Contest 2025",
@@ -30,7 +30,7 @@ const CodingCompetitions = () => {
       description: "Placed 66th worldwide among 500+ elite global teams, top 1%",
       badge: "Top 1%",
       badgeColor: "bg-cyan-500/20 text-cyan-400 border-cyan-500/20",
-      image: "https://media.licdn.com/dms/image/v2/D4E22AQEBDOGfAyrrEw/feedshare-shrink_800/B4EZSFgpnXGgAg-/0/1737406732389?e=1775088000&v=beta&t=mkUbsZpBst1CRr4JO-EJcDo3j6tdSvcTLT0Kscu6U30",
+      image: "/coding_competitions/1737406732389.jpg",
     },
     {
       name: "Advent of Code 2024",
@@ -39,7 +39,7 @@ const CodingCompetitions = () => {
       description: "Completed daily programming puzzles throughout December, all 50 stars earned",
       badge: "Rank #36",
       badgeColor: "bg-emerald-500/20 text-emerald-400 border-emerald-500/20",
-      image: "https://media.licdn.com/dms/image/v2/D4E22AQHH5xlxaLZvZw/feedshare-shrink_800/B4EZP8jzQRHkAg-/0/1735109091926?e=1775088000&v=beta&t=7qfQ61BRD7JmNL5NZeuyUQb6OpIxTDae-xrsO_8egKE",
+      image: "/coding_competitions/1735109091926.gif",
     },
   ]
 
