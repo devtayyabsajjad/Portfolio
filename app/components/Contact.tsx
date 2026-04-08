@@ -57,7 +57,7 @@ const Contact = () => {
           </p>
         </div>
 
-        <div className="max-w-5xl mx-auto grid md:grid-cols-5 gap-6">
+        <div className="max-w-5xl mx-auto grid md:grid-cols-5 gap-4 sm:gap-6">
           {/* Contact Form */}
           <div className="md:col-span-3 bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60 scroll-fade-left">
             <h3 className="text-lg font-bold text-white mb-6">Send a Message</h3>
@@ -133,7 +133,7 @@ const Contact = () => {
               <button
                 type="submit"
                 disabled={status === "sending"}
-                className="w-full inline-flex items-center justify-center gap-2 py-3 bg-gradient-to-r from-gray-700 to-gray-600 text-white font-medium rounded-lg hover:from-gray-600 hover:to-gray-500 transition-all duration-300 text-sm disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full inline-flex items-center justify-center gap-2 py-3 bg-cyan-500 text-black font-medium rounded-lg hover:bg-cyan-400 transition-all duration-300 text-sm disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {status === "sending" ? (
                   <>

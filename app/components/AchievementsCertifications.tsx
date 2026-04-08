@@ -81,7 +81,7 @@ const AchievementsCertifications = () => {
               <h3 className="text-lg font-bold text-cyan-400">Certificates & Recognitions</h3>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 scroll-stagger">
+            <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 sm:gap-4 scroll-stagger">
               {certifications.map((cert, index) => (
                 <div
                   key={index}
@@ -133,7 +133,7 @@ const AchievementsCertifications = () => {
               {/* FAST Daira - Full Width */}
               <div className="bg-[#111111] rounded-2xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
                 <div className="flex flex-col gap-1.5 p-3">
-                  <div className="relative w-full h-64 sm:h-80 md:h-96 rounded-xl overflow-hidden">
+                  <div className="relative w-full h-48 sm:h-80 md:h-96 rounded-xl overflow-hidden">
                     <Image
                       src="/fast_daira/1746330544016.jpg"
                       alt="FAST Daira"
@@ -259,7 +259,7 @@ const AchievementsCertifications = () => {
               <h3 className="text-lg font-bold text-cyan-400">Hackathon Platforms</h3>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 scroll-stagger">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 sm:gap-4 scroll-stagger">
               {hackathonPlatforms.map((platform, index) => (
                 <div
                   key={index}

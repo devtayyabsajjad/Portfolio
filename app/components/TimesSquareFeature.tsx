@@ -5,7 +5,7 @@ import { ExternalLink, Sparkles } from "lucide-react"
 
 const TimesSquareFeature = () => {
     return (
-        <section className="py-24 bg-[#0a0a0a] relative overflow-hidden">
+        <section id="times-square" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
             <div className="container mx-auto px-6">
                 <div className="max-w-6xl mx-auto">
                     {/* Header */}
@@ -34,7 +34,7 @@ const TimesSquareFeature = () => {
                     {/* Bento Grid */}
                     <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 h-auto lg:h-[600px] scroll-fade-up">
                         {/* Main Feature - Left */}
-                        <div className="lg:col-span-2 relative group overflow-hidden rounded-2xl border border-gray-800/60 bg-[#111111]">
+                        <div className="lg:col-span-2 relative group overflow-hidden rounded-2xl border border-gray-800/60 bg-[#111111] h-[280px] sm:h-[400px] lg:h-full">
                             <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
                             <Image
@@ -61,7 +61,7 @@ const TimesSquareFeature = () => {
                         </div>
 
                         {/* Right Column - Stacked */}
-                        <div className="flex flex-col gap-4 h-full">
+                        <div className="flex flex-col gap-4 h-auto lg:h-full">
                             {/* Top Card */}
                             <div className="flex-1 relative group overflow-hidden rounded-2xl border border-gray-800/60 bg-[#111111] min-h-[180px] sm:min-h-[250px]">
                                 <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/50 to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />

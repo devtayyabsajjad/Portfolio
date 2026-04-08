@@ -61,7 +61,7 @@ const Skills = () => {
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold mb-4">
             <span className="text-white">Technologies I </span>
-            <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent">Master</span>
+            <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent">Work With</span>
           </h2>
           <p className="text-gray-500 max-w-2xl mx-auto">
             A comprehensive toolkit for building intelligent, scalable solutions

@@ -137,6 +137,20 @@
   animation-delay: 500ms;
 }
 
+/* Mobile container padding */
+@media (max-width: 480px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Card Hover Glow */
+.hover\:border-gray-700:hover {
+  border-color: rgba(6, 182, 212, 0.15);
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.06), 0 0 40px rgba(6, 182, 212, 0.03);
+}
+
 /* Grid Background */
 .bg-grid {
   background-image: linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),

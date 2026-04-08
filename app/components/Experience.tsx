@@ -129,14 +129,14 @@ const Experience = () => {
         {/* Timeline */}
         <div className="max-w-4xl mx-auto relative">
           {/* Timeline line */}
-          <div className="absolute left-5 md:left-5 top-0 bottom-0 w-px bg-gradient-to-b from-cyan-500/50 via-gray-800 to-gray-800" />
+          <div className="absolute left-3 sm:left-5 top-0 bottom-0 w-px bg-gradient-to-b from-cyan-500/50 via-gray-800 to-gray-800" />
 
           {/* Experience Cards */}
           <div className="space-y-6">
             {experiences.map((exp, index) => (
-              <div key={index} className="relative pl-14 scroll-fade-left">
+              <div key={index} className="relative pl-10 sm:pl-14 scroll-fade-left">
                 {/* Timeline dot */}
-                <div className="absolute left-[14px] top-8 w-3 h-3 rounded-full bg-[#0a0a0a] border-2 border-cyan-500 z-10" />
+                <div className="absolute left-[6px] sm:left-[14px] top-8 w-3 h-3 rounded-full bg-[#0a0a0a] border-2 border-cyan-500 z-10" />
 
                 <div className="group bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
                   {/* Header */}

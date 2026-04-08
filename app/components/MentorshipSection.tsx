@@ -65,8 +65,8 @@ const MentorshipSection = () => {
           <div className="bg-[#111111] rounded-2xl border border-gray-800/60 overflow-hidden">
             <div className="grid md:grid-cols-2 gap-0">
               {/* Left - Badge Cards Visual */}
-              <div className="bg-[#0d0d0d] p-8 flex flex-col items-center justify-center scroll-fade-left">
-                <div className="grid grid-cols-2 gap-3 mb-6 w-full max-w-[280px]">
+              <div className="bg-[#0d0d0d] p-5 sm:p-8 flex flex-col items-center justify-center scroll-fade-left">
+                <div className="grid grid-cols-2 gap-3 mb-6 w-full max-w-[250px] sm:max-w-[280px]">
                   {badgeCards.map((badge, index) => (
                     <div
                       key={index}
@@ -93,7 +93,7 @@ const MentorshipSection = () => {
               </div>
 
               {/* Right - Content */}
-              <div className="p-8 scroll-fade-right">
+              <div className="p-5 sm:p-8 scroll-fade-right">
                 <h3 className="text-xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent mb-2">
                   Topmate Mentorship
                 </h3>

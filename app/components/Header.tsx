@@ -106,7 +106,7 @@ const Header = () => {
 
               {/* Dropdown Menu */}
               {moreOpen && (
-                <div className="absolute top-full right-0 mt-3 w-52 bg-[#111111] rounded-2xl border border-gray-800/60 shadow-2xl shadow-black/50 py-2 animate-fade-in overflow-hidden">
+                <div className="absolute top-full right-0 mt-3 w-44 md:w-52 bg-[#111111] rounded-2xl border border-gray-800/60 shadow-2xl shadow-black/50 py-2 animate-fade-in overflow-hidden">
                   {moreNav.map((item) => (
                     <a
                       key={item.name}

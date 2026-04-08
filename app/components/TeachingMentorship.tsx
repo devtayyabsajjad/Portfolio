@@ -116,10 +116,10 @@ const TeachingMentorship = () => {
               </div>
 
               {/* Description */}
-              <p className="text-gray-400 text-sm mb-4 ml-14">{role.description}</p>
+              <p className="text-gray-400 text-sm mb-4 ml-0 sm:ml-14">{role.description}</p>
 
               {/* Bullets */}
-              <ul className="space-y-2 mb-5 ml-14">
+              <ul className="space-y-2 mb-5 ml-0 sm:ml-14">
                 {role.bullets.map((item, i) => (
                   <li key={i} className="flex items-start gap-2 text-gray-400 text-sm">
                     <span className="w-1 h-1 rounded-full bg-cyan-500 mt-2 flex-shrink-0" />
@@ -129,7 +129,7 @@ const TeachingMentorship = () => {
               </ul>
 
               {/* Tags */}
-              <div className="flex flex-wrap gap-1.5 ml-14">
+              <div className="flex flex-wrap gap-1.5 ml-0 sm:ml-14">
                 {role.tags.map((tag, i) => (
                   <span
                     key={i}

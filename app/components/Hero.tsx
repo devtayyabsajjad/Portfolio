@@ -33,7 +33,7 @@ const Hero = () => {
           {/* Left Content */}
           <div className="flex-shrink-0 text-center lg:text-left lg:max-w-[50%]">
             {/* Name */}
-            <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-[8rem] xl:text-[9rem] font-bold leading-[1.1] mb-8 tracking-tight">
+            <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-[8rem] xl:text-[9rem] font-bold leading-[1.1] mb-8 tracking-tight">
               <span className="text-white block">Tayyab</span>
               <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent block pb-6">
                 Sajjad
@@ -100,7 +100,7 @@ const Hero = () => {
             <div className="absolute -inset-16 bg-cyan-500/[0.07] rounded-full blur-[80px]" />
 
             {/* Image wrapper */}
-            <div className="relative w-[260px] h-[330px] sm:w-[300px] sm:h-[380px] md:w-[340px] md:h-[420px] lg:w-[380px] lg:h-[470px] xl:w-[400px] xl:h-[500px]">
+            <div className="relative w-[220px] h-[280px] sm:w-[280px] sm:h-[360px] md:w-[340px] md:h-[420px] lg:w-[380px] lg:h-[470px] xl:w-[400px] xl:h-[500px]">
               {/* Cyan gradient border glow */}
               <div className="absolute -inset-[1.5px] rounded-[1.4rem] bg-gradient-to-b from-cyan-400/40 via-cyan-500/20 to-cyan-600/5" />
 

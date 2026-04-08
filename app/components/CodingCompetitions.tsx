@@ -50,7 +50,7 @@ const CodingCompetitions = () => {
         <div className="text-center mb-12 scroll-fade-up">
           <div className="flex items-center justify-center gap-3 mb-4">
             <Trophy className="w-7 h-7 text-amber-400" />
-            <h2 className="text-4xl sm:text-5xl font-bold text-white">International Coding Competitions</h2>
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-white">International Coding Competitions</h2>
           </div>
           <p className="text-cyan-400">
             Competing globally in prestigious programming contests
