@@ -229,11 +229,11 @@ const Contact = () => {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
                 </span>
-                <span className="text-sm text-white">Available for <span className="font-medium">new projects</span></span>
+                <span className="text-sm text-white">Open to <span className="font-medium">collaborations</span></span>
               </div>
               <p className="text-xs text-gray-500 leading-relaxed">
-                Currently accepting new freelance projects and full-time opportunities.
-                Let&apos;s discuss how I can help bring your vision to life.
+                Whether it&apos;s a contract role, a startup idea, or a hackathon team &mdash;
+                I&apos;m always up for building something worth building.
               </p>
             </div>
           </div>

@@ -29,26 +29,27 @@ const About = () => {
 
             <div className="space-y-5 text-gray-400 leading-relaxed">
               <p>
-                A person. A developer. A challenger. Or you can better say &mdash;{" "}
-                <span className="text-cyan-400 font-medium">Tayyab</span>.
+                I&apos;m <span className="text-cyan-400 font-medium">Tayyab</span> &mdash; I build things,
+                break into competitions, and teach what I learn along the way.
               </p>
 
               <p>
-                I have a thrive for everything. I want to see what I can achieve in life &mdash;
-                not by sitting idle, but by working as hard as I can. Even when things aren&apos;t
-                in my favor, I push forward with determination and purpose.
+                I never really planned a straight path. I just kept saying yes to hard problems &mdash;
+                hackathons at 3 AM, debugging production code across time zones, explaining recursion
+                to someone who&apos;s never written a for loop. That&apos;s how I ended up here.
               </p>
 
               <p>
-                My journey includes working as an <span className="text-white font-medium">AI Engineer at SAJCO</span> in
-                Riyadh, winning <span className="text-white font-medium">Harvard&apos;s CS50x Puzzle Day 2025</span>,
-                ranking <span className="text-white font-medium">36th globally</span> in Advent of Code 2024 out of
-                252,800+ participants, and mentoring 200+ students worldwide.
+                Right now I&apos;m an <span className="text-white font-medium">AI Engineer at SAJCO</span> in
+                Riyadh. Before that, my team won <span className="text-white font-medium">Harvard&apos;s CS50x
+                Puzzle Day 2025</span>, I placed <span className="text-white font-medium">36th out of
+                252,800+</span> in Advent of Code 2024, and somewhere in between I started
+                mentoring 200+ students because someone once helped me the same way.
               </p>
 
               <p>
-                I believe in growth through action &mdash; learning by doing, failing fast,
-                and rising stronger. Every line of code I write is a step toward something greater.
+                I don&apos;t have a grand philosophy about code. I just like getting better at it
+                every day &mdash; and helping others do the same.
               </p>
             </div>
 
@@ -60,7 +61,7 @@ const About = () => {
               </span>
               <span className="flex items-center gap-1.5">
                 <Briefcase className="w-3.5 h-3.5 text-cyan-500" />
-                Open to Opportunities
+                Building & Shipping
               </span>
             </div>
           </div>
