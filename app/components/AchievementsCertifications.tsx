@@ -81,7 +81,7 @@ const AchievementsCertifications = () => {
               <h3 className="text-lg font-bold text-cyan-400">Certificates & Recognitions</h3>
             </div>
 
-            <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 sm:gap-4 scroll-stagger">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 sm:gap-4 scroll-stagger">
               {certifications.map((cert, index) => (
                 <div
                   key={index}

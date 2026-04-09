@@ -50,7 +50,7 @@ const CodingCompetitions = () => {
         <div className="text-center mb-12 scroll-fade-up">
           <div className="flex items-center justify-center gap-3 mb-4">
             <Trophy className="w-7 h-7 text-amber-400" />
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-white">International Coding Competitions</h2>
+            <h2 className="text-xl sm:text-3xl md:text-5xl font-bold text-white">International Coding Competitions</h2>
           </div>
           <p className="text-cyan-400">
             Competing globally in prestigious programming contests
@@ -58,7 +58,7 @@ const CodingCompetitions = () => {
         </div>
 
         {/* Competition Cards */}
-        <div className="grid md:grid-cols-2 gap-4 max-w-5xl mx-auto scroll-fade-up scroll-stagger">
+        <div className="grid sm:grid-cols-2 gap-4 max-w-5xl mx-auto scroll-fade-up scroll-stagger">
           {competitions.map((comp, index) => (
             <div
               key={index}

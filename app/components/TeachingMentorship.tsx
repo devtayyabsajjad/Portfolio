@@ -1,6 +1,6 @@
 "use client"
 
-import { GraduationCap, Calendar, MapPin, Users } from "lucide-react"
+import { GraduationCap, Calendar, MapPin } from "lucide-react"
 
 const TeachingMentorship = () => {
   const teachingStats = [
@@ -66,7 +66,7 @@ const TeachingMentorship = () => {
         </div>
 
         {/* Stats */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mb-16 scroll-stagger">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto mb-16 scroll-stagger">
           {teachingStats.map((stat, index) => (
             <div
               key={index}

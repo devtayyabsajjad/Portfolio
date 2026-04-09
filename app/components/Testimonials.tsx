@@ -91,7 +91,7 @@ const Testimonials = () => {
             <h3 className="text-lg font-bold text-white">LinkedIn Recommendations</h3>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-4 scroll-stagger">
+          <div className="grid sm:grid-cols-2 gap-4 scroll-stagger">
             {linkedinRecommendations.map((rec, index) => (
               <div
                 key={index}
@@ -139,7 +139,7 @@ const Testimonials = () => {
             </a>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-4 scroll-stagger">
+          <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4 scroll-stagger">
             {topmateReviews.map((review, index) => (
               <div
                 key={index}

@@ -59,14 +59,14 @@ const HackathonWinners = () => {
         </div>
 
         {/* Hackathon Cards */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto mb-16 scroll-fade-up scroll-stagger">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto mb-16 scroll-fade-up scroll-stagger">
           {hackathons.map((hack, index) => (
             <div
               key={index}
               className="group bg-[#111111] rounded-2xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300"
             >
               {/* Image */}
-              <div className="relative h-32 sm:h-40 overflow-hidden">
+              <div className="relative h-36 sm:h-40 md:h-44 overflow-hidden">
                 <Image
                   src={hack.image}
                   alt={hack.name}

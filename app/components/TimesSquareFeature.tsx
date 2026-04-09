@@ -45,12 +45,12 @@ const TimesSquareFeature = () => {
                                 priority
                             />
 
-                            <div className="absolute bottom-0 left-0 p-8 z-20 w-full">
+                            <div className="absolute bottom-0 left-0 p-4 sm:p-6 md:p-8 z-20 w-full">
                                 <div className="inline-flex items-center gap-2 px-3 py-1 bg-emerald-500/20 backdrop-blur-sm rounded-full border border-emerald-500/30 mb-4">
                                     <div className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                                     <span className="text-xs font-semibold text-emerald-300 uppercase tracking-wide">Live in NYC</span>
                                 </div>
-                                <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
+                                <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-2">
                                     Software Engineer on the Big Screen
                                 </h3>
                                 <p className="text-gray-400 text-sm max-w-lg">

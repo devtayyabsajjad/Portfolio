@@ -138,7 +138,7 @@ const Experience = () => {
                 {/* Timeline dot */}
                 <div className="absolute left-[6px] sm:left-[14px] top-8 w-3 h-3 rounded-full bg-[#0a0a0a] border-2 border-cyan-500 z-10" />
 
-                <div className="group bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
+                <div className="group bg-[#111111] rounded-2xl p-4 sm:p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
                   {/* Header */}
                   <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-4">
                     <div className="flex items-start gap-3">
@@ -210,7 +210,7 @@ const Experience = () => {
             </h3>
 
             <div className="max-w-3xl mx-auto scroll-fade-up">
-              <div className="bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
+              <div className="bg-[#111111] rounded-2xl p-4 sm:p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
                 <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
                   <div>
                     <h4 className="font-bold text-white text-lg">Bachelor of Science in Computer Science</h4>

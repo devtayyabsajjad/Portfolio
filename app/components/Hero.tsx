@@ -28,7 +28,7 @@ const Hero = () => {
   return (
     <section className="min-h-screen flex items-center relative overflow-hidden bg-[#0a0a0a]">
       <div className="container mx-auto px-6 lg:px-16 xl:px-20 pt-32 pb-16 relative z-10">
-        <div className="flex flex-col lg:flex-row items-center lg:items-center gap-16 lg:gap-0 lg:justify-between">
+        <div className="flex flex-col lg:flex-row items-center lg:items-center gap-10 md:gap-16 lg:gap-0 lg:justify-between">
 
           {/* Left Content */}
           <div className="flex-shrink-0 text-center lg:text-left lg:max-w-[50%]">

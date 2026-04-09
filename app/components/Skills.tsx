@@ -69,7 +69,7 @@ const Skills = () => {
         </div>
 
         {/* Skills Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto scroll-fade-up scroll-stagger">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto scroll-fade-up scroll-stagger">
           {skillCategories.map((category, index) => (
             <div
               key={index}

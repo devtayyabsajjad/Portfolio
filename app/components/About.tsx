@@ -23,7 +23,7 @@ const About = () => {
 
         {/* Background Card */}
         <div className="max-w-3xl mx-auto scroll-fade-up">
-          <div className="bg-[#111111] rounded-2xl p-8 md:p-10 border border-gray-800/60">
+          <div className="bg-[#111111] rounded-2xl p-5 sm:p-8 md:p-10 border border-gray-800/60">
             <h3 className="text-xl font-bold text-white mb-6">Background</h3>
 
             <div className="space-y-5 text-gray-400 leading-relaxed">
