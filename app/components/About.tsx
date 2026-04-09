@@ -29,27 +29,26 @@ const About = () => {
 
             <div className="space-y-5 text-gray-400 leading-relaxed">
               <p>
-                I&apos;m <span className="text-cyan-400 font-medium">Tayyab</span> &mdash; I build things,
-                break into competitions, and teach what I learn along the way.
+                I&apos;m <span className="text-cyan-400 font-medium">Tayyab</span>. I build things,
+                compete hard, and teach everything I learn.
               </p>
 
               <p>
-                I never really planned a straight path. I just kept saying yes to hard problems &mdash;
-                hackathons at 3 AM, debugging production code across time zones, explaining recursion
-                to someone who&apos;s never written a for loop. That&apos;s how I ended up here.
+                There was never a grand plan. I just kept showing up where the problems were tough.
+                Hackathons at 3 AM, production bugs across time zones, teaching recursion to someone
+                writing their first line of code. One thing led to another and here I am.
               </p>
 
               <p>
-                Right now I&apos;m an <span className="text-white font-medium">AI Engineer at SAJCO</span> in
-                Riyadh. Before that, my team won <span className="text-white font-medium">Harvard&apos;s CS50x
+                Right now I work as an <span className="text-white font-medium">AI Engineer at SAJCO</span> in
+                Riyadh. My team won <span className="text-white font-medium">Harvard&apos;s CS50x
                 Puzzle Day 2025</span>, I placed <span className="text-white font-medium">36th out of
-                252,800+</span> in Advent of Code 2024, and somewhere in between I started
-                mentoring 200+ students because someone once helped me the same way.
+                252,800+</span> in Advent of Code 2024, and along the way I started
+                mentoring 200+ students because someone once did the same for me.
               </p>
 
               <p>
-                I don&apos;t have a grand philosophy about code. I just like getting better at it
-                every day &mdash; and helping others do the same.
+                No big philosophy here. I just want to get better every day and help others do the same.
               </p>
             </div>
 

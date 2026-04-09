@@ -232,7 +232,7 @@ const Contact = () => {
                 <span className="text-sm text-white">Open to <span className="font-medium">collaborations</span></span>
               </div>
               <p className="text-xs text-gray-500 leading-relaxed">
-                Whether it&apos;s a contract role, a startup idea, or a hackathon team &mdash;
+                Whether it&apos;s a contract role, a startup idea, or a hackathon team,
                 I&apos;m always up for building something worth building.
               </p>
             </div>
