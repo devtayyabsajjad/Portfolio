@@ -16,9 +16,8 @@ const About = () => {
             <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent">Am</span>
           </h2>
           <p className="text-gray-500 max-w-2xl mx-auto leading-relaxed">
-            A passionate AI engineer with expertise in building enterprise-grade
-            solutions, winning hackathons, and mentoring developers. I transform
-            complex ideas into elegant digital solutions.
+            AI Engineer. 4x Hackathon Winner. Top 1% Mentor.
+            I build what others are still planning.
           </p>
         </div>
 
@@ -29,26 +28,27 @@ const About = () => {
 
             <div className="space-y-5 text-gray-400 leading-relaxed">
               <p>
-                I&apos;m <span className="text-cyan-400 font-medium">Tayyab</span>. I build things,
-                compete hard, and teach everything I learn.
+                I&apos;m <span className="text-cyan-400 font-medium">Tayyab</span>, an AI Engineer
+                based in Riyadh, Saudi Arabia. I build AI products, compete at a global level,
+                and teach everything I learn along the way.
               </p>
 
               <p>
-                There was never a grand plan. I just kept showing up where the problems were tough.
-                Hackathons at 3 AM, production bugs across time zones, teaching recursion to someone
-                writing their first line of code. One thing led to another and here I am.
+                <span className="text-white font-medium">4x global hackathon winner</span>.
+                Featured on <span className="text-white font-medium">Times Square, NYC</span>.
+                Ranked <span className="text-white font-medium">36th out of 252,800+</span> in
+                Advent of Code 2024. I let the work do the talking.
               </p>
 
               <p>
-                Right now I work as an <span className="text-white font-medium">AI Engineer at SAJCO</span> in
-                Riyadh. My team won <span className="text-white font-medium">Harvard&apos;s CS50x
-                Puzzle Day 2025</span>, I placed <span className="text-white font-medium">36th out of
-                252,800+</span> in Advent of Code 2024, and along the way I started
-                mentoring 200+ students because someone once did the same for me.
+                <span className="text-white font-medium">200+ students</span> mentored,
+                and I helped them grow the same way someone once helped me.
+                Topmate ranked me in the <span className="text-white font-medium">global Top 1%</span> of
+                mentors because I show up and I give everything.
               </p>
 
               <p>
-                No big philosophy here. I just want to get better every day and help others do the same.
+                I don&apos;t talk about code. I ship it.
               </p>
             </div>
 
