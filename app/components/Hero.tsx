@@ -33,12 +33,34 @@ const Hero = () => {
           {/* Left Content */}
           <div className="flex-shrink-0 text-center lg:text-left lg:max-w-[50%]">
             {/* Name */}
-            <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-[8rem] xl:text-[9rem] font-bold leading-[1.1] mb-8 tracking-tight">
+            <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-[8rem] xl:text-[9rem] font-bold leading-[1.1] mb-6 lg:mb-8 tracking-tight">
               <span className="text-white block">Tayyab</span>
               <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent block pb-6">
                 Sajjad
               </span>
             </h1>
+
+            {/* Mobile & Tablet Profile Image - sits between name and roles */}
+            <div className="lg:hidden flex justify-center mb-8">
+              <div className="relative w-[220px] h-[275px] sm:w-[260px] sm:h-[325px] md:w-[300px] md:h-[375px]">
+                <div className="absolute -inset-10 bg-cyan-500/[0.07] rounded-full blur-[70px]" />
+                <div className="absolute -inset-[1.5px] rounded-[1.4rem] bg-gradient-to-b from-cyan-400/40 via-cyan-500/20 to-cyan-600/5" />
+                <div className="relative w-full h-full rounded-[1.3rem] overflow-hidden bg-[#111]">
+                  <Image
+                    src="/img.png"
+                    alt="Tayyab Sajjad"
+                    fill
+                    className="object-cover object-top"
+                    priority
+                    sizes="(max-width: 640px) 220px, (max-width: 768px) 260px, 300px"
+                  />
+                  <div className="absolute bottom-0 left-0 right-0 h-1/3 bg-gradient-to-t from-[#0a0a0a] via-[#0a0a0a]/50 to-transparent" />
+                </div>
+                <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 z-10 bg-[#181818]/90 backdrop-blur-sm text-white px-4 py-2 rounded-xl text-xs sm:text-sm font-medium border border-cyan-500/20 whitespace-nowrap shadow-xl shadow-black/30">
+                  Software <span className="text-cyan-400 font-semibold">Engineer</span>
+                </div>
+              </div>
+            </div>
 
             {/* Roles */}
             <div className="flex flex-wrap justify-center lg:justify-start items-center gap-3 mb-7">
@@ -94,8 +116,8 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Right Content - Profile Image */}
-          <div className="relative flex-shrink-0">
+          {/* Right Content - Profile Image (desktop only) */}
+          <div className="relative flex-shrink-0 hidden lg:block">
             {/* Soft cyan ambient glow behind image */}
             <div className="absolute -inset-16 bg-cyan-500/[0.07] rounded-full blur-[80px]" />
 
