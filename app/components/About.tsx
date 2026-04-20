@@ -4,10 +4,10 @@ import { MapPin, Briefcase } from "lucide-react"
 
 const About = () => {
   return (
-    <section id="about" className="py-24 bg-[#0a0a0a] relative">
-      <div className="container mx-auto px-6">
+    <section id="about" className="py-16 sm:py-20 md:py-24 bg-[#0a0a0a] relative">
+      <div className="container mx-auto px-4 sm:px-6">
         {/* Section Header */}
-        <div className="text-center mb-16 scroll-fade-up">
+        <div className="text-center mb-10 sm:mb-16 scroll-fade-up">
           <span className="inline-block px-4 py-1.5 border border-cyan-500/30 text-cyan-400 rounded-full text-sm font-medium mb-6">
             About Me
           </span>

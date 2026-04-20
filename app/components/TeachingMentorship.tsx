@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { GraduationCap, Calendar, MapPin } from "lucide-react"
 
 const TeachingMentorship = () => {
@@ -15,7 +16,8 @@ const TeachingMentorship = () => {
       title: "Trainer & Moderator",
       org: "iCodeGuru",
       orgColor: "text-cyan-400",
-      type: "Part-time",
+      logo: "/icode.jpg",
+      type: "Volunteer",
       typeColor: "bg-emerald-500/10 text-emerald-400 border-emerald-500/20",
       date: "Nov 2024 – Present",
       location: "Santa Clara, CA – Remote",
@@ -31,9 +33,10 @@ const TeachingMentorship = () => {
     {
       title: "Mentor (Top 1%)",
       org: "Topmate",
-      orgColor: "text-purple-400",
-      type: "Freelance",
-      typeColor: "bg-purple-500/10 text-purple-400 border-purple-500/20",
+      orgColor: "text-cyan-400",
+      logo: "/top.jpg",
+      type: "Volunteer",
+      typeColor: "bg-emerald-500/10 text-emerald-400 border-emerald-500/20",
       date: "2025 – Present",
       location: "Remote",
       description: "Providing 1-on-1 mentorship sessions on software engineering, hackathons, AI development, and career guidance.",
@@ -48,8 +51,8 @@ const TeachingMentorship = () => {
   ]
 
   return (
-    <section id="teaching" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
-      <div className="container mx-auto px-6">
+    <section id="teaching" className="py-16 sm:py-20 md:py-24 bg-[#0a0a0a] relative overflow-hidden">
+      <div className="container mx-auto px-4 sm:px-6">
         {/* Header */}
         <div className="text-center mb-12 scroll-fade-up">
           <span className="inline-block px-4 py-1.5 border border-cyan-500/30 text-cyan-400 rounded-full text-sm font-medium mb-6">
@@ -81,17 +84,35 @@ const TeachingMentorship = () => {
         </div>
 
         {/* Teaching Roles */}
-        <div className="max-w-4xl mx-auto space-y-6">
+        <div className="max-w-4xl mx-auto relative">
+          {/* Timeline line */}
+          <div className="absolute left-3 sm:left-5 top-0 bottom-0 w-px bg-gradient-to-b from-cyan-500/20 via-cyan-500/60 to-cyan-500/20" />
+
+          <div className="space-y-6">
           {roles.map((role, index) => (
             <div
               key={index}
-              className="bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300 scroll-fade-up"
+              className="relative pl-10 sm:pl-14 scroll-fade-up"
             >
+              {/* Timeline dot */}
+              <div className="absolute left-[6px] sm:left-[14px] top-8 w-3 h-3 rounded-full bg-[#0a0a0a] border-2 border-cyan-500 z-10" />
+
+              <div className="bg-[#111111] rounded-2xl p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
               {/* Header */}
               <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-4">
                 <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-lg bg-[#1a1a1a] border border-gray-800/60 flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <GraduationCap className="w-5 h-5 text-gray-400" />
+                  <div className="w-10 h-10 rounded-lg bg-[#1a1a1a] border border-gray-800/60 flex items-center justify-center flex-shrink-0 mt-0.5 overflow-hidden">
+                    {role.logo ? (
+                      <Image
+                        src={role.logo}
+                        alt={role.org}
+                        width={40}
+                        height={40}
+                        className="object-contain w-full h-full p-1"
+                      />
+                    ) : (
+                      <GraduationCap className="w-5 h-5 text-gray-400" />
+                    )}
                   </div>
                   <div>
                     <div className="flex items-center gap-2 flex-wrap">
@@ -140,7 +161,9 @@ const TeachingMentorship = () => {
                 ))}
               </div>
             </div>
+            </div>
           ))}
+          </div>
         </div>
 
         {/* CTA */}

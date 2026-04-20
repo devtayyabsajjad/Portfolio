@@ -48,8 +48,8 @@ const MentorshipSection = () => {
   ]
 
   return (
-    <section id="mentorship" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
-      <div className="container mx-auto px-6">
+    <section id="mentorship" className="py-16 sm:py-20 md:py-24 bg-[#0a0a0a] relative overflow-hidden">
+      <div className="container mx-auto px-4 sm:px-6">
         {/* Header */}
         <div className="text-center mb-12 scroll-fade-up">
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
@@ -62,11 +62,11 @@ const MentorshipSection = () => {
 
         {/* Mentorship Card */}
         <div className="max-w-4xl mx-auto">
-          <div className="bg-[#111111] rounded-2xl border border-gray-800/60 overflow-hidden">
+          <div className="bg-[#111111] rounded-2xl border border-gray-800/60 hover:border-gray-700 transition-all duration-300 overflow-hidden">
             <div className="grid md:grid-cols-2 gap-0">
               {/* Left - Badge Cards Visual */}
               <div className="bg-[#0d0d0d] p-5 sm:p-8 flex flex-col items-center justify-center scroll-fade-left">
-                <div className="grid grid-cols-2 gap-3 mb-6 w-full max-w-[250px] sm:max-w-[280px]">
+                <div className="grid grid-cols-2 gap-3 mb-6 w-full max-w-[320px] sm:max-w-[280px]">
                   {badgeCards.map((badge, index) => (
                     <div
                       key={index}

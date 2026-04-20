@@ -44,10 +44,10 @@ const Contact = () => {
   }
 
   return (
-    <section id="contact" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
-      <div className="container mx-auto px-6">
+    <section id="contact" className="py-16 sm:py-20 md:py-24 bg-[#0a0a0a] relative overflow-hidden">
+      <div className="container mx-auto px-4 sm:px-6">
         {/* Section Header */}
-        <div className="text-center mb-16 scroll-fade-up">
+        <div className="text-center mb-10 sm:mb-16 scroll-fade-up">
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
             Let&apos;s Connect
           </h2>
@@ -59,7 +59,7 @@ const Contact = () => {
 
         <div className="max-w-5xl mx-auto grid md:grid-cols-5 gap-4 sm:gap-6">
           {/* Contact Form */}
-          <div className="md:col-span-3 bg-[#111111] rounded-2xl p-4 sm:p-6 md:p-8 border border-gray-800/60 scroll-fade-left">
+          <div className="md:col-span-3 bg-[#111111] rounded-2xl p-4 sm:p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300 scroll-fade-left">
             <h3 className="text-lg font-bold text-white mb-6">Send a Message</h3>
 
             <form ref={formRef} onSubmit={handleSubmit} className="space-y-4">
@@ -153,7 +153,7 @@ const Contact = () => {
           {/* Right Side Info */}
           <div className="md:col-span-2 space-y-4 scroll-fade-right">
             {/* Contact Info */}
-            <div className="bg-[#111111] rounded-2xl p-6 border border-gray-800/60">
+            <div className="bg-[#111111] rounded-2xl p-6 border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
               <div className="space-y-5">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-lg bg-[#1a1a1a] border border-gray-800/60 flex items-center justify-center">
@@ -179,7 +179,7 @@ const Contact = () => {
             </div>
 
             {/* Follow Me */}
-            <div className="bg-[#111111] rounded-2xl p-6 border border-gray-800/60">
+            <div className="bg-[#111111] rounded-2xl p-6 border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
               <h4 className="text-cyan-400 font-semibold mb-4">Follow Me</h4>
               <div className="flex gap-3 flex-wrap">
                 <a
@@ -222,7 +222,7 @@ const Contact = () => {
             </div>
 
             {/* Availability */}
-            <div className="bg-[#111111] rounded-2xl p-6 border border-gray-800/60">
+            <div className="bg-[#111111] rounded-2xl p-6 border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
               <h4 className="text-cyan-400 font-semibold mb-3">Availability</h4>
               <div className="flex items-center gap-2 mb-3">
                 <span className="relative flex h-2.5 w-2.5">

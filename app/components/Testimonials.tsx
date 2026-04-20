@@ -69,13 +69,13 @@ const Testimonials = () => {
   )
 
   return (
-    <section id="testimonials" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
+    <section id="testimonials" className="py-16 sm:py-20 md:py-24 bg-[#0a0a0a] relative overflow-hidden">
       {/* Subtle grid background */}
       <div className="absolute inset-0 bg-[radial-gradient(#ffffff06_1px,transparent_1px)] [background-size:20px_20px]" />
 
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="container mx-auto px-4 sm:px-6 relative z-10">
         {/* Section Header */}
-        <div className="text-center mb-16 scroll-fade-up">
+        <div className="text-center mb-10 sm:mb-16 scroll-fade-up">
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
             Testimonials
           </h2>

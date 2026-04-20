@@ -11,7 +11,7 @@ const CodingCompetitions = () => {
       year: "2025",
       description: "Team Lead - Won 1st place in Harvard's annual puzzle competition solving 9/9 puzzles",
       badge: "1st Place",
-      badgeColor: "bg-amber-500/20 text-amber-400 border-amber-500/20",
+      badgeColor: "bg-amber-500 text-black border-amber-400",
       image: "/images/CS50x Puzzle Day 2025.png",
     },
     {
@@ -20,7 +20,7 @@ const CodingCompetitions = () => {
       year: "2024",
       description: "Competed in UC Berkeley's prestigious coding competition, ranked 133rd globally",
       badge: "Bronze Medal",
-      badgeColor: "bg-amber-600/20 text-amber-500 border-amber-600/20",
+      badgeColor: "bg-cyan-500 text-black border-cyan-400",
       image: "/coding_competitions/calico_fall_24_bronze_certificate_Tayyab Sajjad.png",
     },
     {
@@ -29,23 +29,30 @@ const CodingCompetitions = () => {
       year: "2025",
       description: "Placed 66th worldwide among 500+ elite global teams, top 1%",
       badge: "Top 1%",
-      badgeColor: "bg-cyan-500/20 text-cyan-400 border-cyan-500/20",
+      badgeColor: "bg-cyan-500 text-black border-cyan-400",
       image: "/coding_competitions/1737406732389.jpg",
     },
     {
       name: "Advent of Code 2024",
       org: "Advent of Code",
       year: "2024",
-      description: "Completed daily programming puzzles throughout December, all 50 stars earned",
+      description: "Ranked 36th globally out of 252,800+ participants, earning all 50 stars across 25 daily challenges",
       badge: "Rank #36",
-      badgeColor: "bg-emerald-500/20 text-emerald-400 border-emerald-500/20",
+      badgeColor: "bg-cyan-500 text-black border-cyan-400",
       image: "/coding_competitions/1735109091926.gif",
     },
   ]
 
+  const stats = [
+    { value: "4+", label: "Hackathons Won" },
+    { value: "AI/ML", label: "Technologies" },
+    { value: "15+", label: "Competitions" },
+    { value: "200+", label: "Students Mentored" },
+  ]
+
   return (
-    <section id="competitions" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
-      <div className="container mx-auto px-6">
+    <section id="competitions" className="py-16 sm:py-20 md:py-24 bg-[#0a0a0a] relative overflow-hidden">
+      <div className="container mx-auto px-4 sm:px-6">
         {/* Header */}
         <div className="text-center mb-12 scroll-fade-up">
           <div className="flex items-center justify-center gap-3 mb-4">
@@ -76,7 +83,7 @@ const CodingCompetitions = () => {
 
                 {/* Badge */}
                 <div className="absolute top-3 right-3">
-                  <span className={`px-2.5 py-1 text-xs font-medium rounded-md border backdrop-blur-sm ${comp.badgeColor}`}>
+                  <span className={`px-2.5 py-1 text-xs font-bold rounded-md border shadow-lg ${comp.badgeColor}`}>
                     {comp.badge}
                   </span>
                 </div>
@@ -95,6 +102,19 @@ const CodingCompetitions = () => {
                 </div>
                 <p className="text-gray-400 text-sm leading-relaxed mt-2">{comp.description}</p>
               </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Stats Row */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mt-12 sm:mt-16">
+          {stats.map((stat, index) => (
+            <div
+              key={index}
+              className="text-center p-6 bg-[#111111] rounded-xl border border-gray-800/60 scroll-scale"
+            >
+              <p className="text-2xl md:text-3xl font-bold text-white mb-1">{stat.value}</p>
+              <p className="text-sm text-gray-500">{stat.label}</p>
             </div>
           ))}
         </div>

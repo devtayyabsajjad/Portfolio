@@ -5,8 +5,8 @@ import { ExternalLink, Sparkles } from "lucide-react"
 
 const TimesSquareFeature = () => {
     return (
-        <section id="times-square" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
-            <div className="container mx-auto px-6">
+        <section id="times-square" className="py-16 sm:py-20 md:py-24 bg-[#0a0a0a] relative overflow-hidden">
+            <div className="container mx-auto px-4 sm:px-6">
                 <div className="max-w-6xl mx-auto">
                     {/* Header */}
                     <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 gap-6 scroll-fade-up">
@@ -38,19 +38,15 @@ const TimesSquareFeature = () => {
                             <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
                             <Image
-                                src="/times-square/8.png"
+                                src="/times-square/7.png"
                                 alt="Featured on Times Square Billboard"
                                 fill
-                                className="object-cover transition-transform duration-700 group-hover:scale-105"
+                                className="object-cover object-[25%_center] transition-transform duration-700 group-hover:scale-105"
                                 priority
                             />
 
                             <div className="absolute bottom-0 left-0 p-4 sm:p-6 md:p-8 z-20 w-full">
-                                <div className="inline-flex items-center gap-2 px-3 py-1 bg-emerald-500/20 backdrop-blur-sm rounded-full border border-emerald-500/30 mb-4">
-                                    <div className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                                    <span className="text-xs font-semibold text-emerald-300 uppercase tracking-wide">Live in NYC</span>
-                                </div>
-                                <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-2">
+                                <h3 className="text-xl sm:text-2xl md:text-3xl font-bold bg-gradient-to-r from-cyan-300 via-sky-400 to-blue-500 bg-clip-text text-transparent mb-2">
                                     Software Engineer on the Big Screen
                                 </h3>
                                 <p className="text-gray-400 text-sm max-w-lg">
@@ -66,10 +62,10 @@ const TimesSquareFeature = () => {
                             <div className="flex-1 relative group overflow-hidden rounded-2xl border border-gray-800/60 bg-[#111111] min-h-[180px] sm:min-h-[250px]">
                                 <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/50 to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
                                 <Image
-                                    src="/times-square/7.png"
+                                    src="/times-square/8.png"
                                     alt="Billboard Display"
                                     fill
-                                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                                    className="object-cover object-[25%_center] transition-transform duration-700 group-hover:scale-105"
                                 />
                             </div>
 

@@ -23,9 +23,9 @@ export default function Home() {
       <Hero />
       <TimesSquareFeature />
       <HackathonWinners />
+      <CodingCompetitions />
       <About />
       <TeachingMentorship />
-      <CodingCompetitions />
       <Experience />
       <Skills />
       <Projects />

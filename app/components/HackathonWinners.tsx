@@ -39,16 +39,9 @@ const HackathonWinners = () => {
     },
   ]
 
-  const stats = [
-    { value: "4+", label: "Hackathons Won" },
-    { value: "AI/ML", label: "Technologies" },
-    { value: "15+", label: "Competitions" },
-    { value: "200+", label: "Students Mentored" },
-  ]
-
   return (
-    <section id="hackathons" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
-      <div className="container mx-auto px-6">
+    <section id="hackathons" className="py-16 sm:py-20 md:py-24 bg-[#0a0a0a] relative overflow-hidden">
+      <div className="container mx-auto px-4 sm:px-6">
         {/* Header */}
         <div className="text-center mb-12 scroll-fade-up">
           <div className="flex items-center justify-center gap-3 mb-2">
@@ -59,7 +52,7 @@ const HackathonWinners = () => {
         </div>
 
         {/* Hackathon Cards */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto mb-16 scroll-fade-up scroll-stagger">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto scroll-fade-up scroll-stagger">
           {hackathons.map((hack, index) => (
             <div
               key={index}
@@ -105,19 +98,6 @@ const HackathonWinners = () => {
                   View Project
                 </a>
               </div>
-            </div>
-          ))}
-        </div>
-
-        {/* Stats Row */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
-          {stats.map((stat, index) => (
-            <div
-              key={index}
-              className="text-center p-6 bg-[#111111] rounded-xl border border-gray-800/60 scroll-scale"
-            >
-              <p className="text-2xl md:text-3xl font-bold text-white mb-1">{stat.value}</p>
-              <p className="text-sm text-gray-500">{stat.label}</p>
             </div>
           ))}
         </div>

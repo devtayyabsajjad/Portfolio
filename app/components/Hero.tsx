@@ -27,7 +27,7 @@ const Hero = () => {
 
   return (
     <section className="min-h-screen flex items-center relative overflow-hidden bg-[#0a0a0a]">
-      <div className="container mx-auto px-6 lg:px-16 xl:px-20 pt-32 pb-16 relative z-10">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-16 xl:px-20 pt-28 sm:pt-32 pb-12 sm:pb-16 relative z-10">
         <div className="flex flex-col lg:flex-row items-center lg:items-center gap-10 md:gap-16 lg:gap-0 lg:justify-between">
 
           {/* Left Content */}
@@ -100,7 +100,7 @@ const Hero = () => {
             <div className="absolute -inset-16 bg-cyan-500/[0.07] rounded-full blur-[80px]" />
 
             {/* Image wrapper */}
-            <div className="relative w-[220px] h-[280px] sm:w-[280px] sm:h-[360px] md:w-[340px] md:h-[420px] lg:w-[380px] lg:h-[470px] xl:w-[400px] xl:h-[500px]">
+            <div className="relative w-[240px] h-[300px] sm:w-[280px] sm:h-[360px] md:w-[340px] md:h-[420px] lg:w-[380px] lg:h-[470px] xl:w-[400px] xl:h-[500px] max-w-full">
               {/* Cyan gradient border glow */}
               <div className="absolute -inset-[1.5px] rounded-[1.4rem] bg-gradient-to-b from-cyan-400/40 via-cyan-500/20 to-cyan-600/5" />
 

@@ -61,10 +61,10 @@ const AchievementsCertifications = () => {
   ]
 
   return (
-    <section id="achievements" className="py-24 bg-[#0a0a0a] relative overflow-hidden">
-      <div className="container mx-auto px-6">
+    <section id="achievements" className="py-16 sm:py-20 md:py-24 bg-[#0a0a0a] relative overflow-hidden">
+      <div className="container mx-auto px-4 sm:px-6">
         {/* Header */}
-        <div className="text-center mb-16 scroll-fade-up">
+        <div className="text-center mb-10 sm:mb-16 scroll-fade-up">
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
             Achievements & Certifications
           </h2>
@@ -133,7 +133,7 @@ const AchievementsCertifications = () => {
               {/* FAST Daira - Full Width */}
               <div className="bg-[#111111] rounded-2xl overflow-hidden border border-gray-800/60 hover:border-gray-700 transition-all duration-300">
                 <div className="flex flex-col gap-1.5 p-3">
-                  <div className="relative w-full h-48 sm:h-80 md:h-96 rounded-xl overflow-hidden">
+                  <div className="relative w-full h-48 sm:h-64 md:h-80 lg:h-96 rounded-xl overflow-hidden">
                     <Image
                       src="/fast_daira/1746330544016.jpg"
                       alt="FAST Daira"
