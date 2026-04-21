@@ -1,11 +1,52 @@
 import type { Metadata } from 'next'
 import './globals.css'
 
+const siteUrl = 'https://tayyabsajjad.com'
+const title = 'Tayyab Sajjad | AI Engineer & Full-Stack Developer'
+const description = 'AI Engineer turning capable models into products people actually use. 4x international hackathon winner, Top 1% mentor, featured on a Times Square billboard in NYC.'
+
 export const metadata: Metadata = {
-  title: 'Tayyab Sajjad - AI Engineer & Full-Stack Developer',
-  description: 'Portfolio of Tayyab Sajjad - AI Engineer, 4x Hackathon Winner, and Tech Mentor. Featured on Times Square, NYC.',
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  keywords: [
+    'Tayyab Sajjad',
+    'AI Engineer',
+    'Full-Stack Developer',
+    'LLM Integration',
+    'Conversational AI',
+    'Hackathon Winner',
+    'Tech Mentor',
+    'Riyadh',
+  ],
+  authors: [{ name: 'Tayyab Sajjad', url: siteUrl }],
+  creator: 'Tayyab Sajjad',
   icons: {
     icon: '/favicon.svg',
+  },
+  openGraph: {
+    type: 'website',
+    url: siteUrl,
+    siteName: 'Tayyab Sajjad',
+    title,
+    description,
+    images: [
+      {
+        url: '/img.png',
+        alt: 'Tayyab Sajjad - AI Engineer Portfolio',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title,
+    description,
+    creator: '@tayyabsajjad',
+    images: ['/img.png'],
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
 }
 

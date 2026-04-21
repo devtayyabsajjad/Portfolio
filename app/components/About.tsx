@@ -16,8 +16,7 @@ const About = () => {
             <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent">Am</span>
           </h2>
           <p className="text-gray-500 max-w-2xl mx-auto leading-relaxed">
-            AI Engineer. 4x Hackathon Winner. Top 1% Mentor.
-            I build what others are still planning.
+            AI Engineer turning capable models into products people actually use.
           </p>
         </div>
 
@@ -28,27 +27,27 @@ const About = () => {
 
             <div className="space-y-5 text-gray-400 leading-relaxed">
               <p>
-                I&apos;m <span className="text-cyan-400 font-medium">Tayyab</span>, an AI Engineer
-                based in Riyadh, Saudi Arabia. I build AI products, compete at a global level,
-                and teach everything I learn along the way.
+                I&apos;m <span className="text-cyan-400 font-medium">Tayyab</span>, an AI Engineer.
+                I build AI products, compete at a global level, and mentor other engineers.
+                The products I build ship across the{" "}
+                <span className="text-white font-medium">US, UK, and Netherlands</span>, with a
+                focus on LLM integration, conversational AI, and intelligent automation.
               </p>
 
               <p>
-                <span className="text-white font-medium">4x global hackathon winner</span>.
-                Featured on <span className="text-white font-medium">Times Square, NYC</span>.
-                Ranked <span className="text-white font-medium">36th out of 252,800+</span> in
-                Advent of Code 2024. I let the work do the talking.
+                I compete globally. <span className="text-white font-medium">4x international hackathon winner</span>,
+                presenting AI solutions against top teams from around the world.{" "}
+                <span className="text-white font-medium">Two titles at LabLab.ai</span>,{" "}
+                <span className="text-white font-medium">two at Pak Angels</span>. Last year I placed{" "}
+                <span className="text-white font-medium">36th out of 252,800+</span> in Advent of
+                Code and <span className="text-white font-medium">66th worldwide</span> at the MIT
+                Coding Contest.
               </p>
 
               <p>
-                <span className="text-white font-medium">200+ students</span> mentored,
-                and I helped them grow the same way someone once helped me.
-                Topmate ranked me in the <span className="text-white font-medium">global Top 1%</span> of
-                mentors because I show up and I give everything.
-              </p>
-
-              <p>
-                I don&apos;t talk about code. I ship it.
+                <span className="text-white font-medium">200+ students</span> mentored, holding a{" "}
+                <span className="text-white font-medium">global Top 1% mentor ranking</span> and featured
+                on a <span className="text-white font-medium">Times Square billboard in NYC</span>.
               </p>
             </div>
 

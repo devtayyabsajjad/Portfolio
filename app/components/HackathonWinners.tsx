@@ -17,7 +17,7 @@ const HackathonWinners = () => {
       name: "Period Care",
       platform: "Lablab.ai",
       description: "Women's health platform with AI-powered support",
-      link: "https://lablab.ai/ai-hackathons/replit-and-cursor-hackathon/b-taji-force/period-care?_gl=1*16d7mwr*_up*MQ..*_ga*MzI4NTc5MDQuMTc3MzY1NTE5NQ..*_ga_0DKXC1L0Y7*czE3NzM2NTUxOTQkbzEkZzAkdDE3NzM2NTUxOTQkajYwJGwwJGg2OTg3NDI3NDA.",
+      link: "https://lablab.ai/ai-hackathons/replit-and-cursor-hackathon/b-taji-force/period-care",
       image: "/images/project-period-care.jpg",
       badge: "Lablab.ai",
     },

@@ -36,8 +36,7 @@ const Contact = () => {
       setStatus("success")
       setFormData({ from_name: "", from_email: "", subject: "", message: "" })
       setTimeout(() => setStatus("idle"), 5000)
-    } catch (error) {
-      console.error("EmailJS Error:", error)
+    } catch {
       setStatus("error")
       setTimeout(() => setStatus("idle"), 5000)
     }
