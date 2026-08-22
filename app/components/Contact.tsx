@@ -1,18 +1,18 @@
 "use client"
 
-import { useState, useRef } from "react"
+import { useState } from "react"
 import { Mail, MapPin, Github, Linkedin, Send, CheckCircle, AlertCircle, Loader2 } from "lucide-react"
-import emailjs from "@emailjs/browser"
 
 const Contact = () => {
-  const formRef = useRef<HTMLFormElement>(null)
   const [formData, setFormData] = useState({
     from_name: "",
     from_email: "",
     subject: "",
     message: "",
+    website: "",
   })
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle")
+  const [errorMessage, setErrorMessage] = useState("")
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value })
@@ -23,20 +23,22 @@ const Contact = () => {
     setStatus("sending")
 
     try {
-      // Send both emails in parallel
-      const serviceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!
-      const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!
-      const notifyTemplate = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_NOTIFY!
-      const replyTemplate = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_REPLY!
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      })
 
-      await Promise.all([
-        emailjs.sendForm(serviceId, notifyTemplate, formRef.current!, publicKey),
-        emailjs.sendForm(serviceId, replyTemplate, formRef.current!, publicKey),
-      ])
+      if (!res.ok) {
+        const { error } = await res.json().catch(() => ({ error: "" }))
+        throw new Error(error)
+      }
+
       setStatus("success")
-      setFormData({ from_name: "", from_email: "", subject: "", message: "" })
+      setFormData({ from_name: "", from_email: "", subject: "", message: "", website: "" })
       setTimeout(() => setStatus("idle"), 5000)
-    } catch {
+    } catch (err) {
+      setErrorMessage(err instanceof Error ? err.message : "")
       setStatus("error")
       setTimeout(() => setStatus("idle"), 5000)
     }
@@ -61,7 +63,18 @@ const Contact = () => {
           <div className="md:col-span-3 bg-[#111111] rounded-2xl p-4 sm:p-6 md:p-8 border border-gray-800/60 hover:border-gray-700 transition-all duration-300 scroll-fade-left">
             <h3 className="text-lg font-bold text-white mb-6">Send a Message</h3>
 
-            <form ref={formRef} onSubmit={handleSubmit} className="space-y-4">
+            <form onSubmit={handleSubmit} className="space-y-4">
+              {/* Hidden from people, irresistible to bots. */}
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                value={formData.website}
+                onChange={handleChange}
+                className="absolute left-[-9999px] w-px h-px opacity-0"
+              />
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="text-sm text-cyan-400 font-medium mb-1.5 block">Name</label>
@@ -125,7 +138,7 @@ const Contact = () => {
               {status === "error" && (
                 <div className="flex items-center gap-2 text-red-400 text-sm bg-red-500/10 border border-red-500/20 rounded-lg px-4 py-3">
                   <AlertCircle className="w-4 h-4" />
-                  Failed to send message. Please try again or email me directly.
+                  {errorMessage || "Failed to send message. Please try again or email me directly."}
                 </div>
               )}
 
