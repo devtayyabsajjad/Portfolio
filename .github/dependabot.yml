@@ -1,0 +1,19 @@
+version: 2
+
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore"
+    groups:
+      # Batch routine patch and minor bumps into a single PR to keep noise low.
+      # Security updates still open their own PR as soon as an advisory lands,
+      # and majors arrive as separate PRs so they can be reviewed on their own.
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
