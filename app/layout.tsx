@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import './globals.css'
 
-const siteUrl = 'https://tayyabsajjad.com'
+const siteUrl = 'https://www.tayyabsajjad.com'
 const title = 'Tayyab Sajjad | AI Engineer & Full-Stack Developer'
 const description = 'AI Engineer turning capable models into products people actually use. 4x international hackathon winner, Top 1% mentor, featured on a Times Square billboard in NYC.'
 
@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
+  alternates: {
+    canonical: '/',
+  },
   keywords: [
     'Tayyab Sajjad',
     'AI Engineer',

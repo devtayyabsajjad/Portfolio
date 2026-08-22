@@ -15,12 +15,22 @@ const ContactSchema = z.object({
 // floods that reuse a warm instance rather than enforcing a global cap.
 const MAX_PER_WINDOW = 5
 const WINDOW_MS = 60 * 60 * 1000
+const MAX_TRACKED_IPS = 10_000
 const hits = new Map<string, number[]>()
+
+// Without this the Map keeps one entry per distinct IP for the life of the instance.
+const sweep = (now: number) => {
+  for (const [key, times] of hits) {
+    if (!times.length || now - times[times.length - 1] >= WINDOW_MS) hits.delete(key)
+  }
+}
 
 const recentHits = (ip: string) => {
   const now = Date.now()
   const recent = (hits.get(ip) ?? []).filter((t) => now - t < WINDOW_MS)
-  hits.set(ip, recent)
+  if (recent.length) hits.set(ip, recent)
+  else hits.delete(ip)
+  if (hits.size > MAX_TRACKED_IPS) sweep(now)
   return recent
 }
 
@@ -131,6 +141,10 @@ export async function POST(request: Request) {
     )
   }
 
+  // The recipient here is whatever address the caller typed, so the body is fixed
+  // text with nothing caller supplied in it. Echoing their name, subject or message
+  // back would turn this route into a relay for delivering arbitrary content from a
+  // domain that passes SPF, DKIM and DMARC.
   // The auto reply is a courtesy, so a failure here must not fail the request.
   const autoReply = await resend.emails.send({
     from,
@@ -139,12 +153,8 @@ export async function POST(request: Request) {
     subject: "Thanks for reaching out",
     html: shell(
       "Message received",
-      `<p style="margin:0 0 16px;">Hi ${safe.name},</p>
+      `<p style="margin:0 0 16px;">Hi there,</p>
        <p style="margin:0 0 16px;">Thanks for getting in touch. Your message landed safely and I will get back to you shortly.</p>
-       <p style="margin:0 0 8px;color:#6b7280;font-size:13px;">Here is what you sent:</p>
-       <div style="padding:14px 16px;background:#f9fafb;border-left:3px solid #00e5ff;border-radius:4px;color:#374151;font-size:14px;">
-         <strong>${safe.subject}</strong><br />${safe.message}
-       </div>
        <p style="margin:20px 0 0;">Best,<br />Tayyab Sajjad</p>`,
     ),
   })

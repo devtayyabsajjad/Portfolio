@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useRef, useEffect } from "react"
 import { Mail, MapPin, Github, Linkedin, Send, CheckCircle, AlertCircle, Loader2 } from "lucide-react"
 
 const Contact = () => {
@@ -13,6 +13,16 @@ const Contact = () => {
   })
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle")
   const [errorMessage, setErrorMessage] = useState("")
+  const resetTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
+
+  // A timer armed by one submission must not fire during the next one, or it flips
+  // status back to "idle" and re-enables the button while a request is still open.
+  useEffect(() => () => clearTimeout(resetTimer.current), [])
+
+  const scheduleReset = () => {
+    clearTimeout(resetTimer.current)
+    resetTimer.current = setTimeout(() => setStatus("idle"), 5000)
+  }
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value })
@@ -20,6 +30,8 @@ const Contact = () => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
+    clearTimeout(resetTimer.current)
+    setErrorMessage("")
     setStatus("sending")
 
     try {
@@ -36,11 +48,11 @@ const Contact = () => {
 
       setStatus("success")
       setFormData({ from_name: "", from_email: "", subject: "", message: "", website: "" })
-      setTimeout(() => setStatus("idle"), 5000)
+      scheduleReset()
     } catch (err) {
       setErrorMessage(err instanceof Error ? err.message : "")
       setStatus("error")
-      setTimeout(() => setStatus("idle"), 5000)
+      scheduleReset()
     }
   }
 
