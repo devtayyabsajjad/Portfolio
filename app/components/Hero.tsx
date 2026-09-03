@@ -81,8 +81,7 @@ const Hero = () => {
             {/* CTA Buttons */}
             <div className="flex flex-wrap justify-center lg:justify-start gap-4 mb-16">
               <a
-                href="https://drive.google.com/file/d/1NiiRs0HOhrggrUYmz0SoSd0M2mQNt8WS/view?usp=sharing"
-                target="_blank"
+                href="https://drive.google.com/file/d/1jYweHBURPWvdTXQxOsaDhpUI6LsIPsPW/view?usp=sharing"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-cyan-500 text-black font-semibold py-3.5 px-8 rounded-full hover:bg-cyan-400 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/25"
               >
