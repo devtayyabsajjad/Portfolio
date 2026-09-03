@@ -9,20 +9,26 @@ const KaggleIcon = ({ className }: { className?: string }) => (
   </svg>
 )
 
-const TopmateIcon = ({ className }: { className?: string }) => (
+const ScholarIcon = ({ className }: { className?: string }) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor">
-    <circle cx="12" cy="6" r="4" />
-    <path d="M12 12c-4.42 0-8 2.58-8 5.5V20h16v-2.5c0-2.92-3.58-5.5-8-5.5z" />
+    <path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z" />
+  </svg>
+)
+
+const LeetCodeIcon = ({ className }: { className?: string }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="currentColor">
+    <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z" />
   </svg>
 )
 
 const Hero = () => {
   const socialLinks = [
-    { icon: Github, href: "https://github.com/devtayyabsajjad", label: "GitHub" },
-    { icon: Linkedin, href: "https://www.linkedin.com/in/devtayyabsajjad", label: "LinkedIn" },
-    { icon: KaggleIcon, href: "https://www.kaggle.com/devtayyabsajjad", label: "Kaggle" },
-    { icon: TopmateIcon, href: "https://topmate.io/tayyabsajjad", label: "Topmate" },
-    { icon: Mail, href: "mailto:devtayyabsajjad@gmail.com", label: "Email" },
+    { icon: Github, href: "https://github.com/devtayyabsajjad", label: "GitHub", hover: "hover:text-white hover:border-white/40 hover:bg-white/5" },
+    { icon: Linkedin, href: "https://www.linkedin.com/in/devtayyabsajjad", label: "LinkedIn", hover: "hover:text-[#0A66C2] hover:border-[#0A66C2]/40 hover:bg-[#0A66C2]/5" },
+    { icon: KaggleIcon, href: "https://www.kaggle.com/devtayyabsajjad", label: "Kaggle", hover: "hover:text-[#20BEFF] hover:border-[#20BEFF]/40 hover:bg-[#20BEFF]/5" },
+    { icon: ScholarIcon, href: "https://scholar.google.com/citations?user=KSeY2O8AAAAJ&hl=en", label: "Google Scholar", hover: "hover:text-[#4285F4] hover:border-[#4285F4]/40 hover:bg-[#4285F4]/5" },
+    { icon: LeetCodeIcon, href: "https://leetcode.com/u/devtayyabsajjad/", label: "LeetCode", hover: "hover:text-[#FFA116] hover:border-[#FFA116]/40 hover:bg-[#FFA116]/5" },
+    { icon: Mail, href: "mailto:devtayyabsajjad@gmail.com", label: "Email", hover: "hover:text-cyan-400 hover:border-cyan-500/40 hover:bg-cyan-500/5" },
   ]
 
   return (
@@ -73,7 +79,7 @@ const Hero = () => {
 
             {/* Description */}
             <p className="text-gray-500 text-sm sm:text-[17px] max-w-[480px] mx-auto lg:mx-0 mb-10 leading-[1.7]">
-              Software Engineer @SAJCO | AI & ML Engineer | GenAI Specialist |
+              Software Engineer | AI & ML Engineer | GenAI Specialist |
               Full Stack Developer | 4x Intl Hackathon Winner @lablab.ai |
               CS50x Harvard Puzzle Day Winner | Global Competitor | Topmate Top 1%
             </p>
@@ -82,6 +88,7 @@ const Hero = () => {
             <div className="flex flex-wrap justify-center lg:justify-start gap-4 mb-16">
               <a
                 href="https://drive.google.com/file/d/1jYweHBURPWvdTXQxOsaDhpUI6LsIPsPW/view?usp=sharing"
+                target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-cyan-500 text-black font-semibold py-3.5 px-8 rounded-full hover:bg-cyan-400 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/25"
               >
@@ -98,7 +105,7 @@ const Hero = () => {
             </div>
 
             {/* Social Links */}
-            <div className="flex justify-center lg:justify-start items-center gap-4">
+            <div className="flex flex-wrap justify-center lg:justify-start items-center gap-4">
               <span className="text-sm text-gray-600">Connect:</span>
               {socialLinks.map((social) => (
                 <a
@@ -106,7 +113,7 @@ const Hero = () => {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-11 h-11 rounded-full border border-gray-800 flex items-center justify-center text-gray-600 hover:text-cyan-400 hover:border-cyan-500/40 hover:bg-cyan-500/5 transition-all duration-300"
+                  className={`group w-11 h-11 rounded-full border border-gray-800 flex items-center justify-center text-gray-600 ${social.hover} transition-all duration-300`}
                   aria-label={social.label}
                 >
                   <social.icon className="w-[18px] h-[18px]" />

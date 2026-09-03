@@ -3,7 +3,7 @@ import './globals.css'
 
 const siteUrl = 'https://www.tayyabsajjad.com'
 const title = 'Tayyab Sajjad | AI Engineer & Full-Stack Developer'
-const description = 'AI Engineer turning capable models into products people actually use. 4x international hackathon winner, Top 1% mentor, featured on a Times Square billboard in NYC.'
+const description = 'AI Engineer turning capable models into products people actually use. Published ML researcher, 4x international hackathon winner, Top 1% mentor, featured on a Times Square billboard in NYC.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -21,6 +21,10 @@ export const metadata: Metadata = {
     'Hackathon Winner',
     'Tech Mentor',
     'Riyadh',
+    'Machine Learning Research',
+    'Hyperparameter Optimization',
+    'Meta-Learning',
+    'OpenML-CC18',
   ],
   authors: [{ name: 'Tayyab Sajjad', url: siteUrl }],
   creator: 'Tayyab Sajjad',

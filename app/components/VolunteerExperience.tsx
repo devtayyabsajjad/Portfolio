@@ -3,14 +3,7 @@
 import Image from "next/image"
 import { GraduationCap, Calendar, MapPin } from "lucide-react"
 
-const TeachingMentorship = () => {
-  const teachingStats = [
-    { value: "200+", label: "Students Mentored" },
-    { value: "15+", label: "Countries" },
-    { value: "4+", label: "Organizations" },
-    { value: "30+", label: "Workshops & Sessions" },
-  ]
-
+const VolunteerExperience = () => {
   const roles = [
     {
       title: "Trainer & Moderator",
@@ -34,7 +27,7 @@ const TeachingMentorship = () => {
       title: "Mentor (Top 1%)",
       org: "Topmate",
       orgColor: "text-cyan-400",
-      logo: "/top.jpg",
+      logo: "/top.png",
       type: "Volunteer",
       typeColor: "bg-emerald-500/10 text-emerald-400 border-emerald-500/20",
       date: "2025 – Present",
@@ -51,36 +44,21 @@ const TeachingMentorship = () => {
   ]
 
   return (
-    <section id="teaching" className="py-16 sm:py-20 md:py-24 bg-[#0a0a0a] relative overflow-hidden">
+    <section id="volunteer" className="py-16 sm:py-20 md:py-24 bg-[#0a0a0a] relative overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6">
         {/* Header */}
         <div className="text-center mb-12 scroll-fade-up">
           <span className="inline-block px-4 py-1.5 border border-cyan-500/30 text-cyan-400 rounded-full text-sm font-medium mb-6">
-            Professional Educator
+            Community Impact
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-            <span className="text-white">Teaching & </span>
-            <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent">Mentorship</span>
+            <span className="text-white">Volunteer </span>
+            <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent">Experience</span>
           </h2>
           <p className="text-gray-500 max-w-xl mx-auto">
             Sharing knowledge and empowering the next generation of developers
             through structured teaching and mentorship.
           </p>
-        </div>
-
-        {/* Stats */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto mb-16 scroll-stagger">
-          {teachingStats.map((stat, index) => (
-            <div
-              key={index}
-              className="text-center p-5 bg-[#111111] rounded-xl border border-gray-800/60"
-            >
-              <p className="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent mb-1">
-                {stat.value}
-              </p>
-              <p className="text-xs text-gray-500">{stat.label}</p>
-            </div>
-          ))}
         </div>
 
         {/* Teaching Roles */}
@@ -183,4 +161,4 @@ const TeachingMentorship = () => {
   )
 }
 
-export default TeachingMentorship
+export default VolunteerExperience

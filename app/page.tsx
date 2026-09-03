@@ -3,9 +3,11 @@ import Hero from "./components/Hero"
 import TimesSquareFeature from "./components/TimesSquareFeature"
 import HackathonWinners from "./components/HackathonWinners"
 import About from "./components/About"
-import TeachingMentorship from "./components/TeachingMentorship"
+import VolunteerExperience from "./components/VolunteerExperience"
+import Education from "./components/Education"
 import CodingCompetitions from "./components/CodingCompetitions"
 import Experience from "./components/Experience"
+import ResearchPublications from "./components/ResearchPublications"
 import Skills from "./components/Skills"
 import Projects from "./components/Projects"
 import AchievementsCertifications from "./components/AchievementsCertifications"
@@ -25,13 +27,15 @@ export default function Home() {
       <HackathonWinners />
       <CodingCompetitions />
       <About />
-      <TeachingMentorship />
       <Experience />
+      <VolunteerExperience />
+      <Education />
+      <ResearchPublications />
       <Skills />
       <Projects />
       <AchievementsCertifications />
-      <MentorshipSection />
       <Testimonials />
+      <MentorshipSection />
       <Contact />
       <Footer />
     </main>

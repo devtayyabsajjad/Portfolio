@@ -15,9 +15,9 @@ const Header = () => {
       setScrolled(window.scrollY > 20)
 
       const sections = [
-        "contact", "testimonials", "mentorship", "achievements",
-        "projects", "skills", "experience", "competitions",
-        "teaching", "about", "hackathons"
+        "contact", "mentorship", "testimonials", "achievements",
+        "projects", "skills", "research", "education",
+        "volunteer", "experience", "about", "competitions", "hackathons"
       ]
       let found = false
       for (const section of sections) {
@@ -54,9 +54,11 @@ const Header = () => {
 
   const moreNav = [
     { name: "Skills", href: "#skills", id: "skills" },
-    { name: "Teaching", href: "#teaching", id: "teaching" },
+    { name: "Volunteer", href: "#volunteer", id: "volunteer" },
     { name: "Competitions", href: "#competitions", id: "competitions" },
     { name: "Experience", href: "#experience", id: "experience" },
+    { name: "Education", href: "#education", id: "education" },
+    { name: "Research", href: "#research", id: "research" },
     { name: "Achievements", href: "#achievements", id: "achievements" },
     { name: "Hackathons", href: "#hackathons", id: "hackathons" },
     { name: "Mentorship", href: "#mentorship", id: "mentorship" },

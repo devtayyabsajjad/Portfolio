@@ -32,9 +32,10 @@ Education: BS in Information Technology, University of Agriculture Faisalabad, 2
 
 ## What the site contains
 
-One page, thirteen sections, in render order: Hero, Times Square feature, Hackathon Winners,
-International Coding Competitions, About, Teaching and Mentorship, Experience and Education, Skills,
-Projects, Achievements and Certifications, Mentorship, Testimonials, and Contact.
+One page, fifteen sections, in render order: Hero, Times Square feature, Hackathon Winners,
+International Coding Competitions, About, Experience, Volunteer Experience, Education,
+Research and Publications, Skills, Projects, Achievements and Certifications, Testimonials,
+Mentorship, and Contact.
 
 Featured projects, each with a GitHub link on the site: Human to Mars, Period Care, Dr. Well,
 EduNexus 2.0, BizNexus AI, and Sehat Connect.
@@ -126,8 +127,8 @@ set, the rest of the site works fine and the form returns "Email is not configur
 
 There is also a `lint` script, but the repo has no ESLint dependency or config yet, so running it
 would start Next's ESLint setup rather than lint anything. Note that `next.config.mjs` sets
-`eslint.ignoreDuringBuilds` and `typescript.ignoreBuildErrors`, so a passing build is not a type
-check. Run `npx tsc --noEmit` for that.
+`eslint.ignoreDuringBuilds`, so a passing build skips linting; type errors do fail the build, and
+`npx tsc --noEmit` runs the same check standalone.
 
 ## Deployment
 
